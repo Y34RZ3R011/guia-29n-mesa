@@ -1,0 +1,3769 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>29N · Guía de Presidencia de Mesa</title>
+  <meta name="description" content="Guía interactiva offline de consulta rápida para la Presidencia de Mesa en las Elecciones a Cortes Generales del 29 de noviembre de 2026 (29N).">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var savedScheme = localStorage.getItem('guia29n_color_scheme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+      var savedTextSize = localStorage.getItem('guia29n_text_size');
+      if (savedTextSize === 'large') {
+        document.documentElement.dataset.textSize = 'large';
+      }
+    } catch (e) {}
+  </script>
+  <meta name="theme-color" content="#8B1E32" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14171A" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="29N Mesa">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iI0ZBRjdGMiIvPgogIDxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjQ3MiIgaGVpZ2h0PSI0NzIiIHJ4PSI5NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOEIxRTMyIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTYsIDcyKSBzY2FsZSg2LjI1KSI+CiAgICA8cGF0aCBkPSJNNCAzNiBBMjggMjggMCAwIDEgMTcuNSAxMi4yIEwyMy4yIDIxLjQgQTE3IDE3IDAgMCAwIDE1IDM2IFoiIGZpbGw9IiM4QjFFMzIiLz4KICAgIDxwYXRoIGQ9Ik0yMC4yIDEwLjcgQTI4IDI4IDAgMCAxIDQzLjggMTAuNyBMMzguMSAyMCBBMTcgMTcgMCAwIDAgMjUuOSAyMCBaIiBmaWxsPSIjOEIxRTMyIi8+CiAgICA8cGF0aCBkPSJNNDYuNSAxMi4yIEEyOCAyOCAwIDAgMSA2MCAzNiBMNDkgMzYgQTE3IDE3IDAgMCAwIDQwLjggMjEuNCBaIiBmaWxsPSIjOEIxRTMyIi8+CiAgICA8cGF0aCBkPSJNMTkgMzYgQTEzIDEzIDAgMCAxIDMwLjIgMjMuMSBMMzAuMiAzNiBaIiBmaWxsPSIjQTYyQTQwIi8+CiAgICA8cGF0aCBkPSJNMzMuOCAyMy4xIEExMyAxMyAwIDAgMSA0NSAzNiBMMzMuOCAzNiBaIiBmaWxsPSIjQTYyQTQwIi8+CiAgPC9nPgogIDx0ZXh0IHg9IjI1NiIgeT0iMzg4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAnU0YgUHJvIERpc3BsYXknLCAnU2Vnb2UgVUknLCBSb2JvdG8sIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZvbnQtc2l6ZT0iMTEwIiBmaWxsPSIjMUMxOTE3IiBsZXR0ZXItc3BhY2luZz0iLTMiPjI5TjwvdGV4dD4KICA8dGV4dCB4PSIyNTYiIHk9IjQzOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ii1hcHBsZS1zeXN0ZW0sIEJsaW5rTWFjU3lzdGVtRm9udCwgJ1NGIFBybyBUZXh0JywgJ1NlZ29lIFVJJywgUm9ib3RvLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjM0IiBmaWxsPSIjOEIxRTMyIiBsZXR0ZXItc3BhY2luZz0iNCI+TUVTQTwvdGV4dD4KPC9zdmc+Cg==">
+  <style>
+/* ==========================================================================
+   29N · Guía de Presidencia de Mesa — Modern CSS Design System
+   Offline-first, iPhone safe-area aware, light-dark() adaptive
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  /* Surfaces & Ink */
+  --bg: light-dark(#F6F4EF, #101316);
+  --surface: light-dark(#FFFFFF, #191E23);
+  --surface-subtle: light-dark(#EFECE5, #222830);
+  --surface-elevated: light-dark(#FFFFFF, #20262E);
+  --ink: light-dark(#181A1F, #F2F4F7);
+  --ink-muted: light-dark(#525A66, #A7B0BC);
+  --border: light-dark(#E2DDD4, #2E3640);
+  --border-strong: light-dark(#CFC8BC, #404B59);
+
+  /* Brand & Semantic Palette */
+  --brand: light-dark(#8B1E32, #E36B81);
+  --brand-strong: light-dark(#6F1526, #F0879A);
+  --brand-soft: light-dark(#F9E8EC, #341920);
+  --brand-on: light-dark(#FFFFFF, #14080B);
+
+  --ok: light-dark(#176B45, #4AD395);
+  --ok-soft: light-dark(#E6F6EE, #122E22);
+  --warn: light-dark(#9A5708, #F4B459);
+  --warn-soft: light-dark(#FEF3DF, #322410);
+  --danger: light-dark(#B42318, #F97066);
+  --danger-soft: light-dark(#FEECEB, #361717);
+  --info: light-dark(#175CD3, #74AEFF);
+  --info-soft: light-dark(#EAF2FF, #14243B);
+
+  /* Ballot Colors: Congreso (Blanco) & Senado (Sepia) */
+  --congreso-bg: light-dark(#FFFFFF, #252B33);
+  --congreso-border: light-dark(#BFC6D0, #556170);
+  --congreso-ink: light-dark(#1E293B, #E2E8F0);
+  --senado-bg: light-dark(#F7E3C6, #3A2C1B);
+  --senado-border: light-dark(#C99A5B, #9A713C);
+  --senado-ink: light-dark(#5E3B11, #F5D7AC);
+
+  /* Layout & Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-size-base: 16px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --header-h: 58px;
+  --nav-h: 66px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+:root[data-text-size="large"] {
+  --font-size-base: 18.5px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--font-size-base);
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 100dvh;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 0.75rem 1rem;
+  background: var(--brand);
+  color: var(--brand-on);
+  z-index: 200;
+  font-weight: 700;
+}
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+/* ==========================================================================
+   Header & Bottom Navigation
+   ========================================================================== */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.header-inner {
+  max-width: 780px;
+  margin: 0 auto;
+  height: var(--header-h);
+  padding: 0 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.brand-mark {
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-sub {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.icon-btn:hover {
+  background: var(--surface-subtle);
+}
+
+.sos-pill {
+  height: 38px;
+  padding: 0 0.8rem;
+  border-radius: 999px;
+  border: none;
+  background: var(--danger);
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--danger) 35%, transparent);
+}
+
+.sos-pill:active {
+  transform: scale(0.97);
+}
+
+.app-main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0.9rem 0.9rem calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 1.5rem);
+}
+
+.view-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.loading-state {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border);
+  padding: 0.35rem 0.25rem calc(0.35rem + env(safe-area-inset-bottom, 0px));
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 52px;
+  padding: 0.25rem 0.15rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 0.68rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.nav-item span {
+  text-align: center;
+  line-height: 1.1;
+}
+
+.nav-item[aria-current="page"] {
+  color: var(--brand);
+  background: var(--brand-soft);
+  font-weight: 700;
+}
+
+.nav-item-sos[aria-current="page"] {
+  color: var(--danger);
+  background: var(--danger-soft);
+}
+
+/* ==========================================================================
+   Cards, Banners, Pills & Buttons
+   ========================================================================== */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.card + .card {
+  margin-top: 0;
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.card-subtitle {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  margin-top: 0.15rem;
+}
+
+.section-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.section-intro h1 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.section-intro p {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+/* Horizontal pill tabs (phases / tools / filters) */
+.pill-bar {
+  display: flex;
+  gap: 0.45rem;
+  overflow-x: auto;
+  padding: 0.15rem 0.05rem 0.3rem;
+  scrollbar-width: none;
+}
+.pill-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.pill-btn {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.pill-btn.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--brand-on);
+}
+
+.pill-btn .pill-time {
+  font-size: 0.72rem;
+  opacity: 0.82;
+  font-weight: 600;
+}
+
+/* Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.badge-brand { background: var(--brand-soft); color: var(--brand); }
+.badge-ok { background: var(--ok-soft); color: var(--ok); }
+.badge-warn { background: var(--warn-soft); color: var(--warn); }
+.badge-danger { background: var(--danger-soft); color: var(--danger); }
+.badge-info { background: var(--info-soft); color: var(--info); }
+.badge-congreso {
+  background: var(--congreso-bg);
+  color: var(--congreso-ink);
+  border: 1px solid var(--congreso-border);
+}
+.badge-senado {
+  background: var(--senado-bg);
+  color: var(--senado-ink);
+  border: 1px solid var(--senado-border);
+}
+
+/* Callout alerts */
+.callout {
+  padding: 0.8rem 0.9rem;
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--info);
+  background: var(--info-soft);
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.callout strong {
+  font-weight: 800;
+}
+
+.callout-warn { border-left-color: var(--warn); background: var(--warn-soft); }
+.callout-danger { border-left-color: var(--danger); background: var(--danger-soft); }
+.callout-ok { border-left-color: var(--ok); background: var(--ok-soft); }
+.callout-brand { border-left-color: var(--brand); background: var(--brand-soft); }
+
+/* Status strip (now / mesa info) */
+.status-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 0.84rem;
+}
+
+.status-strip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+.btn:active { transform: scale(0.98); }
+
+.btn-primary {
+  background: var(--brand);
+  color: var(--brand-on);
+}
+.btn-secondary {
+  background: var(--surface-subtle);
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+.btn-danger {
+  background: var(--danger);
+  color: #FFFFFF;
+}
+.btn-outline-danger {
+  background: transparent;
+  color: var(--danger);
+  border-color: var(--danger);
+}
+.btn-sm {
+  min-height: 36px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.82rem;
+}
+
+/* Inline glossary term button */
+.term-link {
+  display: inline;
+  padding: 0 0.25rem;
+  margin: 0;
+  border: none;
+  border-bottom: 1.5px dashed var(--brand);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--brand-soft) 70%, transparent);
+  color: var(--brand-strong);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Action Steps & Checklists
+   ========================================================================== */
+.step-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.94rem;
+}
+
+.step-num {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-weight: 800;
+  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.1rem;
+}
+
+.checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.check-row input[type="checkbox"] {
+  width: 21px;
+  height: 21px;
+  margin: 0.1rem 0 0;
+  flex-shrink: 0;
+  accent-color: var(--ok);
+  cursor: pointer;
+}
+
+.check-row.is-done {
+  background: var(--ok-soft);
+  border-color: color-mix(in srgb, var(--ok) 35%, transparent);
+}
+
+.check-row.is-done .check-label {
+  text-decoration: line-through;
+  opacity: 0.78;
+}
+
+.check-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.check-label {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.check-note {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.progress-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.progress-track {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--ok);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+/* ==========================================================================
+   Modern Accessible Accordion (<details> / <summary>)
+   ========================================================================== */
+.official-details {
+  margin-top: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  overflow: hidden;
+}
+
+.official-details > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 0.85rem;
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--brand-strong);
+  cursor: pointer;
+  user-select: none;
+}
+
+.official-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.official-details > summary::before {
+  content: "";
+  inline-size: 0.9em;
+  block-size: 0.9em;
+  flex-shrink: 0;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat center / contain;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat center / contain;
+  rotate: -90deg;
+}
+
+.official-details[open] > summary::before {
+  rotate: 0deg;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .official-details > summary::before {
+    transition: rotate 0.2s ease;
+  }
+}
+
+.official-details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.official-details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .official-details::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+.official-body {
+  padding: 0 0.85rem 0.85rem;
+  font-size: 0.86rem;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
+}
+
+.official-ref {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Interactive Tools (Decision Tree, Vote Classifier, Prorroga, Actas)
+   ========================================================================== */
+.choice-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+}
+
+.choice-btn {
+  text-align: left;
+  padding: 0.85rem 0.95rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.choice-btn:hover {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.choice-btn strong {
+  font-size: 0.94rem;
+}
+
+.choice-btn span {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.verdict-box {
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.verdict-ok { background: var(--ok-soft); border-color: var(--ok); }
+.verdict-danger { background: var(--danger-soft); border-color: var(--danger); }
+.verdict-warn { background: var(--warn-soft); border-color: var(--warn); }
+
+.verdict-title {
+  font-size: 1.15rem;
+  font-weight: 900;
+}
+
+/* Ballot Visual Comparison (Valid vs Null SVG cards) */
+.ballot-compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0.7rem;
+  margin-top: 0.5rem;
+}
+
+.ballot-fig {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.65rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ballot-fig figcaption {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.ballot-case-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.ballot-case {
+  padding: 0.8rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.ballot-case-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Forms & Calculators */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+@media (max-width: 420px) {
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.field small {
+  font-weight: 400;
+  color: var(--ink-muted);
+  font-size: 0.76rem;
+}
+
+.field input, .field select {
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.field input:focus, .field select:focus {
+  outline: 2px solid var(--brand);
+  outline-offset: 1px;
+  border-color: var(--brand);
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.metric-card {
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.metric-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.metric-value {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.timer-readout {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Tables / Comparison */
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.compare-table th, .compare-table td {
+  padding: 0.6rem 0.55rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.compare-table th {
+  font-weight: 800;
+  background: var(--surface-subtle);
+  font-size: 0.8rem;
+}
+
+/* Documents Visual Matrix */
+.doc-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+}
+
+.doc-card {
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.doc-card.doc-ok { border-left: 5px solid var(--ok); }
+.doc-card.doc-danger { border-left: 5px solid var(--danger); }
+.doc-card.doc-warn { border-left: 5px solid var(--warn); }
+.doc-card.doc-info { border-left: 5px solid var(--info); }
+
+/* Envelopes 1, 2, 3 visual cards */
+.envelope-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.envelope-card {
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.envelope-flap {
+  padding: 0.75rem 1rem;
+  background: var(--brand-soft);
+  border-bottom: 1px dashed var(--brand);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.envelope-body {
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* ==========================================================================
+   Native <dialog> Modals (Top Layer, Scroll Contained, Safari Fallback Ready)
+   ========================================================================== */
+.app-dialog {
+  width: min(94vw, 560px);
+  max-height: min(88dvh, 720px);
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-md);
+  margin: auto;
+}
+
+.app-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-dialog-compact {
+  width: min(92vw, 440px);
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(12, 15, 20, 0.58);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.dialog-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.dialog-close {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dialog-body {
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Search Dialog */
+.search-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.6rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg);
+  font-size: 1rem;
+}
+
+.search-input:focus {
+  outline: 2px solid var(--brand);
+  outline-offset: 1px;
+  border-color: var(--brand);
+}
+
+.search-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chip {
+  min-height: 34px;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-subtle);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.search-hit {
+  text-align: left;
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.search-hit:hover {
+  border-color: var(--brand);
+}
+
+.search-hit-meta {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--brand);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.search-hit-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.search-hit-snippet {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+/* Settings Dialog */
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.settings-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.settings-heading {
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.settings-hint {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.radio-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.radio-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.radio-card:has(input:checked) {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+
+.radio-card input {
+  margin-top: 0.2rem;
+  accent-color: var(--brand);
+}
+
+.radio-card strong {
+  display: block;
+  font-size: 0.86rem;
+}
+
+.radio-card span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.settings-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.segmented {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.seg-btn {
+  min-height: 36px;
+  padding: 0.25rem 0.7rem;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.seg-btn.active {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Print support */
+@media print {
+  .app-header, .bottom-nav, .pill-bar, .btn { display: none !important; }
+  .app-main { padding: 0; max-width: 100%; }
+  .card { break-inside: avoid; box-shadow: none; }
+}
+
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 40" width="32" height="20" aria-hidden="true">
+          <path d="M4 36 A28 28 0 0 1 17.5 12.2 L23.2 21.4 A17 17 0 0 0 15 36 Z" fill="currentColor"/>
+          <path d="M20.2 10.7 A28 28 0 0 1 43.8 10.7 L38.1 20 A17 17 0 0 0 25.9 20 Z" fill="currentColor"/>
+          <path d="M46.5 12.2 A28 28 0 0 1 60 36 L49 36 A17 17 0 0 0 40.8 21.4 Z" fill="currentColor"/>
+          <path d="M19 36 A13 13 0 0 1 30.2 23.1 L30.2 36 Z" fill="currentColor" opacity="0.82"/>
+          <path d="M33.8 23.1 A13 13 0 0 1 45 36 L33.8 36 Z" fill="currentColor" opacity="0.82"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">29N · Presidencia</span>
+          <span class="brand-sub" id="live-status-text">Cortes Generales 2026</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btn-open-search" aria-label="Buscar en toda la guía">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="btn-open-settings" aria-label="Ajustes de Mesa y apariencia">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+        </button>
+        <button type="button" class="sos-pill" id="btn-header-sos" aria-label="Abrir incidencias urgentes S.O.S.">
+          S.O.S.
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="app-main" tabindex="-1">
+    <div id="view-root" class="view-container">
+      <div class="loading-state">Cargando guía electoral 29N…</div>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <button type="button" class="nav-item" data-tab="jornada" aria-current="page">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <polyline points="12 7 12 12 15.5 14"/>
+      </svg>
+      <span>Jornada</span>
+    </button>
+    <button type="button" class="nav-item" data-tab="asistentes">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 11l3 3L22 4"/>
+        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+      </svg>
+      <span>Asistentes</span>
+    </button>
+    <button type="button" class="nav-item nav-item-sos" data-tab="sos">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+        <line x1="12" y1="9" x2="12" y2="13"/>
+        <line x1="12" y1="17" x2="12.01" y2="17"/>
+      </svg>
+      <span>S.O.S.</span>
+    </button>
+    <button type="button" class="nav-item" data-tab="trato">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      <span>Trato y Orden</span>
+    </button>
+    <button type="button" class="nav-item" data-tab="docs">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+      </svg>
+      <span>Docs y Glosario</span>
+    </button>
+  </nav>
+
+  <!-- Modal: Búsqueda Global -->
+  <dialog id="dialog-search" class="app-dialog" closedby="any" aria-labelledby="dialog-search-title">
+    <div class="dialog-header">
+      <h1 id="dialog-search-title" class="dialog-title">Buscar en la guía 29N</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Cerrar búsqueda">✕</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div class="search-field-wrap">
+        <input type="search" id="global-search-input" class="search-input" placeholder="Ej.: MiDNI, tarjeta censal, correo, nulo, braille, sobre 1…" autocomplete="off" autofocus>
+      </div>
+      <div class="search-chips" id="search-quick-chips" aria-label="Búsquedas frecuentes">
+        <button type="button" class="chip" data-search-term="MiDNI">MiDNI</button>
+        <button type="button" class="chip" data-search-term="tarjeta censal">Tarjeta censal</button>
+        <button type="button" class="chip" data-search-term="papeletas">Faltan papeletas</button>
+        <button type="button" class="chip" data-search-term="voto por correo">Voto por correo</button>
+        <button type="button" class="chip" data-search-term="sobre 1">Sobre 1</button>
+        <button type="button" class="chip" data-search-term="nulo">Voto nulo</button>
+        <button type="button" class="chip" data-search-term="interventor">Interventores</button>
+        <button type="button" class="chip" data-search-term="braille">Braille</button>
+      </div>
+      <div id="search-results" class="search-results" aria-live="polite"></div>
+    </div>
+  </dialog>
+
+  <!-- Modal: Ajustes de Mesa y Apariencia -->
+  <dialog id="dialog-settings" class="app-dialog" closedby="any" aria-labelledby="dialog-settings-title">
+    <div class="dialog-header">
+      <h1 id="dialog-settings-title" class="dialog-title">Ajustes de tu Mesa</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Cerrar ajustes" autofocus>✕</button>
+      </form>
+    </div>
+    <div class="dialog-body settings-body">
+      <section class="settings-section">
+        <h2 class="settings-heading">Circunscripción (límite de Senado y voto de interventores)</h2>
+        <p class="settings-hint">Ajusta automáticamente el máximo de candidatos al Senado y las reglas de voto de interventores.</p>
+        <div class="radio-stack" id="settings-constituency">
+          <label class="radio-card">
+            <input type="radio" name="constituency" value="peninsula">
+            <div>
+              <strong>Península (hasta 3 candidatos al Senado)</strong>
+              <span>Interventores votan si están censados en la misma provincia.</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="constituency" value="islas_mayores">
+            <div>
+              <strong>Gran Canaria, Tenerife, Mallorca, Ceuta o Melilla (hasta 2)</strong>
+              <span>En islas, interventores censados en la misma isla.</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="constituency" value="islas_menores">
+            <div>
+              <strong>Menorca, Ibiza-Formentera, Fuerteventura, La Gomera, El Hierro, Lanzarote o La Palma (solo 1)</strong>
+              <span>Interventores censados en la misma isla.</span>
+            </div>
+          </label>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2 class="settings-heading">Datos útiles de mi colegio (solo en este dispositivo)</h2>
+        <div class="form-grid">
+          <label class="field">
+            <span>Sección / Mesa</span>
+            <input type="text" id="input-mesa-id" placeholder="Ej.: Distrito 02 · Sección 014 · Mesa B">
+          </label>
+          <label class="field">
+            <span>Teléfono Junta Electoral de Zona (JEZ)</span>
+            <input type="tel" id="input-jez-phone" placeholder="Facilitado por Representante Adm.">
+          </label>
+          <label class="field">
+            <span>Representante de la Administración</span>
+            <input type="text" id="input-rep-info" placeholder="Nombre y teléfono">
+          </label>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2 class="settings-heading">Apariencia y lectura</h2>
+        <div class="settings-row">
+          <span class="settings-label">Tema de color</span>
+          <div class="segmented" role="group" aria-label="Seleccionar tema de color">
+            <button type="button" class="seg-btn" data-theme-choice="system" id="theme-btn-system">Sistema</button>
+            <button type="button" class="seg-btn" data-theme-choice="light">Claro</button>
+            <button type="button" class="seg-btn" data-theme-choice="dark">Oscuro</button>
+          </div>
+        </div>
+        <div class="settings-row">
+          <span class="settings-label">Tamaño de letra</span>
+          <div class="segmented" role="group" aria-label="Seleccionar tamaño de letra">
+            <button type="button" class="seg-btn" data-size-choice="normal">Normal</button>
+            <button type="button" class="seg-btn" data-size-choice="large">Grande</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2 class="settings-heading">Datos de sesión</h2>
+        <p class="settings-hint" id="storage-status-hint"></p>
+        <div class="settings-actions">
+          <button type="button" class="btn btn-outline-danger" id="btn-reset-checks">Reiniciar checklists y cálculos</button>
+        </div>
+      </section>
+    </div>
+  </dialog>
+
+  <!-- Modal: Definición Rápida de Glosario -->
+  <dialog id="dialog-glossary" class="app-dialog app-dialog-compact" closedby="any" aria-labelledby="dialog-glossary-title">
+    <div class="dialog-header">
+      <h1 id="dialog-glossary-title" class="dialog-title">Término</h1>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Cerrar definición" autofocus>✕</button>
+      </form>
+    </div>
+    <div class="dialog-body" id="dialog-glossary-body"></div>
+  </dialog>
+
+  <script>
+window.__GUIA_29N_SINGLEFILE__ = true;
+/* ==========================================================================
+   Base de Conocimiento 29N · Elecciones a Cortes Generales 2026
+   Fuentes:
+   1. Manual de instrucciones para las personas que integran las Mesas
+      electorales (Ministerio del Interior / JEC, 29N 2026, 37 págs.)
+   2. Manual para participar en una mesa electoral — Lectura Fácil
+      (Plena Inclusión España / CEACOG, 29N 2026, 68 págs.)
+   ========================================================================== */
+
+window.GUIA_29N = {
+  meta: {
+    electionName: 'Elecciones a Cortes Generales 2026',
+    dateLabel: 'Domingo 29 de noviembre de 2026 (29N)',
+    dietAmount: '75 €'
+  },
+
+  constituencies: {
+    peninsula: {
+      id: 'peninsula',
+      label: 'Península',
+      shortLabel: 'Península (máx. 3 Senado)',
+      senateMax: 3,
+      interventorRule: 'Pueden votar en esta Mesa si están censados en cualquier Mesa de la misma provincia.'
+    },
+    islas_mayores: {
+      id: 'islas_mayores',
+      label: 'Gran Canaria, Tenerife, Mallorca, Ceuta o Melilla',
+      shortLabel: 'GC / TF / Mallorca / Ceuta / Melilla (máx. 2 Senado)',
+      senateMax: 2,
+      interventorRule: 'En islas (Gran Canaria, Tenerife, Mallorca) deben estar censados en cualquier Mesa de la misma isla. En Ceuta y Melilla, en la propia circunscripción.'
+    },
+    islas_menores: {
+      id: 'islas_menores',
+      label: 'Menorca, Ibiza, Formentera, Fuerteventura, La Gomera, El Hierro, Lanzarote o La Palma',
+      shortLabel: 'Islas menores (máx. 1 Senado)',
+      senateMax: 1,
+      interventorRule: 'Deben estar censados en cualquier Mesa de la misma isla. Si no lo están, solo pueden votar por correo.'
+    }
+  },
+
+  /* ========================================================================
+     1. FASES DE LA JORNADA ELECTORAL
+     ======================================================================== */
+  phases: [
+    {
+      id: 'constitucion',
+      shortTitle: 'Constitución',
+      timeRange: '08:00 – 09:00',
+      title: 'Reunión, comprobación de material y constitución',
+      summary: 'A las 08:00 se reúnen titulares y suplentes. Antes de las 09:00 hay que comprobar todo el material, acreditar a interventores (hasta las 08:30) y firmar el Acta de Constitución.',
+      rightsBanner: {
+        title: 'Tus derechos como integrante de la Mesa',
+        items: [
+          'Dieta de 75 € por desempeñar tus funciones.',
+          'Permiso retribuido el día de la votación (si es laborable) + reducción de 5 horas en tu jornada laboral del lunes siguiente (cuenta ajena y personal funcionario).',
+          'Protección del Sistema de la Seguridad Social frente a contingencias derivadas de tu participación.'
+        ]
+      },
+      checklistId: 'chk_constitucion',
+      checklistTitle: 'Checklist de apertura (08:00 – 09:00)',
+      checklist: [
+        { id: 'c1', label: 'Reunión de 1 Presidencia + 2 Vocalías a las 08:00', note: 'Si falta alguien, entra su suplente. Si falta Presidencia y sus suplentes, asume Vocal 1º.' },
+        { id: 'c2', label: 'Anotar a suplentes no incorporados y darles justificante (M.3)', note: 'Sus nombres y apellidos son obligatorios en el Acta de Constitución; su firma es opcional.' },
+        { id: 'c3', label: 'Acreditar interventores/as (08:00 a 08:30)', note: 'Numerar credenciales y copias por orden de llegada. Máx. 2 por candidatura.' },
+        { id: 'c4', label: '2 Urnas cerradas, precintadas y señalizadas (delante y detrás)', note: 'Sobre BLANCO = Congreso. Sobre SEPIA = Senado.' },
+        { id: 'c5', label: 'Cabina próxima + sobres y papeletas de TODAS las candidaturas', note: 'Colocadas por orden de proclamación, en cantidad suficiente.' },
+        { id: 'c6', label: 'Exponer visible la Lista del Callejero y rango de apellidos', note: 'Para que cada votante confirme si esta es su Mesa.' },
+        { id: 'c7', label: 'Verificar Censo, Apéndices, Lista Numerada y Actas autocopiativas', note: 'Constitución (única), Escrutinio y Sesión (Congreso y Senado), 3 sobres S-5 y recibos M.2.' },
+        { id: 'c8', label: 'Comprobar dispositivo móvil verificador QR de MiDNI', note: 'Debe tener cámara y navegador con el verificador oficial de MiDNI operativo.' },
+        { id: 'c9', label: 'Comprobar Voto Accesible (Braille) antes de las 09:00', note: 'Si hay listado de DNI Braille, debe haber 1 kit por persona. Si falta alguno, avisar a la JEZ antes de las 09:00.' },
+        { id: 'c10', label: 'Rellenar, firmar y entregar copias del Acta de Constitución', note: 'Solo 1 copia por candidatura que la solicite.' }
+      ],
+      blocks: [
+        {
+          id: 'const-reunion',
+          title: '1. Reunión y gestión de suplentes',
+          badge: '08:00',
+          badgeType: 'brand',
+          steps: [
+            'La Mesa se compone siempre de 3 personas: 1 Presidencia y 2 Vocalías. Para cada cargo hay 2 suplentes.',
+            'Desde primera hora dispones de apoyo en el local: la persona Representante de la Administración (tiene el teléfono directo de la Junta Electoral de Zona).',
+            'Una vez constituida la Mesa con las 3 personas titulares (o sustituciones), las personas suplentes sobrantes pueden marcharse.',
+            'Antes de que se marchen: apunta obligatoriamente sus nombres y apellidos en el Acta de Constitución (pueden firmar si lo desean) y entrégales el Certificado de Asistencia (Modelo M.3).'
+          ],
+          officialText: 'A las 8 de la mañana del día de la votación deben estar presentes en el local electoral las tres personas que integran la Mesa y sus suplentes. Una vez constituida la Mesa, las personas suplentes que no hayan tenido que sustituir a las titulares pueden abandonar el local electoral, no sin antes hacer constar en el acta de constitución de la Mesa sus nombres y apellidos, pudiendo acompañarse de la firma de quienes lo deseen. Asimismo, la Mesa les debe entregar un justificante de asistencia.',
+          officialRef: 'Manual Oficial, pág. 3 · Lectura Fácil, págs. 17-18 y 27'
+        },
+        {
+          id: 'const-interventores',
+          title: '2. Incorporación de interventores/as',
+          badge: '08:00 – 08:30',
+          badgeType: 'warn',
+          steps: [
+            'Recibe a los interventores e interventoras entre las 08:00 y las 08:30. Pídeles su nombramiento y compáralo con las copias de la Mesa.',
+            'Numera cada nombramiento (y su copia) según el orden en que se presentan. Solo pueden actuar un máximo de 2 por candidatura (si llegan más, toma posesión quien presentó primero la credencial).',
+            'Basta una sola acreditación para actuar en Congreso y Senado si la formación concurre a ambos procesos.',
+            'Reconoce su cargo, apunta sus nombres en el Acta de Constitución y devuélveles su nombramiento — EXCEPTO si la Mesa no hubiera recibido las copias: en ese caso quédate los originales para meterlos en el Sobre nº 1 al final del día.'
+          ],
+          callout: {
+            type: 'warn',
+            title: '¿Y si llegan después de las 08:30?',
+            text: 'Una vez confeccionada el Acta de Constitución, NO se les da posesión del cargo como interventores, pero SÍ podrán votar en la Mesa al final si cumplen los requisitos de circunscripción.'
+          },
+          officialText: 'Entre las 8 y las 8.30 de la mañana, la Mesa recibe a los interventores e interventoras que se presenten y que deben entregar sus nombramientos a la Mesa para que esta pueda compararlos con las copias de las que esta dispone. Se les devolverán los nombramientos, excepto si no se hubiesen recibido las copias (en este caso se conservarán para el sobre nº 1). Si se duda de la autenticidad o identidad, o no hay copias, la Presidencia deberá darles posesión si así lo exigen y anotarlo en el acta de constitución para esclarecimiento posterior.',
+          officialRef: 'Manual Oficial, págs. 4, 6 y 23 · Lectura Fácil, págs. 19 y 27'
+        },
+        {
+          id: 'const-material',
+          title: '3. Urnas, colores, censo, MiDNI y Braille',
+          badge: 'Material clave',
+          badgeType: 'info',
+          steps: [
+            'Urnas: una para Congreso (pegar sobre BLANCO delante y detrás) y otra para Senado (pegar sobre SEPIA delante y detrás). Deben estar cerradas y precintadas. Si falta urna o precinto roto → avisar a la JEZ y asegurar el cierre con cualquier medio disponible si no llega precinto.',
+            'Sobres y papeletas: en la cabina o mesa auxiliar próxima, de TODAS las candidaturas por orden de proclamación. Blanco = Congreso (1 papeleta por partido); Sepia = Senado (papeleta única con todas las candidaturas).',
+            'Censo y Apéndices: comprueba si hay apéndices (altas/bajas de última hora o votantes por correo sin "C"). Las listas del censo de la Mesa nunca salen del local y van al Sobre nº 1. Expón el Callejero en sitio visible.',
+            'Móvil verificador MiDNI: comprueba que funciona la cámara y el navegador con el verificador QR oficial de MiDNI.',
+            'Voto accesible (Braille): revisa si hay listado con DNI y un kit Braille por cada persona. Si falta algún kit, avisa a la JEZ ANTES de las 09:00.'
+          ],
+          officialText: 'Las listas del censo electoral deben permanecer dentro del local electoral y deben incluirse en el sobre nº 1 al finalizar la jornada. Las representaciones de las candidaturas podrán llevar consigo, una vez finalizada la jornada, las listas del censo de que dispusieran antes de la jornada electoral (Acuerdo JEC 8/06/2015). El dispositivo móvil con cámara y navegador incorpora el verificador QR oficial de la web de MiDNI para leer el código QR temporal generado por Policía Nacional.',
+          officialRef: 'Manual Oficial, págs. 4-7 · Lectura Fácil, págs. 21-26'
+        },
+        {
+          id: 'const-acta',
+          title: '4. Acta de Constitución de la Mesa',
+          badge: 'Antes de 09:00',
+          badgeType: 'ok',
+          steps: [
+            'La Presidencia rellena el Acta de Constitución (documento único y autocopiativo para ambos procesos).',
+            'Firman: Presidencia, Vocales e Interventores/as posesionados.',
+            'Anota obligatoriamente los nombres y apellidos de los suplentes que acudieron y no entraron en la Mesa.',
+            'Entrega copia del acta si la piden representantes, apoderados o interventores: SOLO 1 copia por candidatura.'
+          ],
+          officialText: 'La Presidencia rellenará el acta de constitución de la Mesa, y la firmará junto con vocales, interventores e interventoras a quienes se haya dado posesión de su cargo. Solo debe entregarse una copia del acta por candidatura. Si la Presidencia rehúsa o demora la entrega, se extenderá protesta por duplicado (un ejemplar al expediente electoral y otro remitido por quien reclama a la Junta Electoral).',
+          officialRef: 'Manual Oficial, págs. 7 y 23 · Lectura Fácil, págs. 28 y 65'
+        }
+      ]
+    },
+    {
+      id: 'votacion',
+      shortTitle: 'Votación',
+      timeRange: '09:00 – 20:00',
+      title: 'Desarrollo de la votación',
+      summary: 'A las 09:00 anuncia "Empieza la votación". Siempre debe haber al menos 2 miembros en la Mesa. Vigila identificación original, letra "C" de correo y abastecimiento de papeletas.',
+      calloutBanner: {
+        type: 'brand',
+        title: 'Frase oficial a las 09:00',
+        text: 'Una vez constituida la Mesa, la Presidencia anuncia en voz alta: «Empieza la votación».'
+      },
+      blocks: [
+        {
+          id: 'vot-pasos',
+          title: 'Secuencia estándar con cada votante (5 pasos)',
+          badge: 'Rutina',
+          badgeType: 'ok',
+          steps: [
+            '1. Identificación: el votante dice su nombre y muestra documento ORIGINAL: DNI, App MiDNI (QR generado en directo), Pasaporte con foto o Carné de conducir con foto. ✅ Valen caducados. ❌ Nunca fotocopias.',
+            '2. Comprobación en Censo (y Apéndices): los vocales (y si quieren, interventores) comprueban que figura inscrito y NO tiene letra "C" ni copia de interventor en otra Mesa.',
+            '3. Entrega a Presidencia: el votante entrega el/los sobre(s) cerrado(s) a la Presidencia.',
+            '4. Anuncio e introducción: sin ocultar nunca el sobre a la vista del público, dices en voz alta su nombre y añades «vota», devolviéndole el sobre para que lo introduzca en la urna correspondiente.',
+            '5. Lista numerada de votantes: se anota nombre, apellidos y su número de orden en el censo (o que aporta certificación de alta / sentencia). Si solo vota en una elección, marca una "X" en la columna de la elección en que se abstiene.'
+          ],
+          callout: {
+            type: 'warn',
+            title: 'Solo se vota una vez',
+            text: 'No es obligatorio votar en Congreso y Senado, pero quien vota solo en una elección NO puede volver más tarde a votar en la otra. El votante tiene derecho a verificar que su nombre está bien anotado.'
+          },
+          officialText: 'Durante toda la jornada electoral la Mesa ha de contar con la presencia, al menos, de dos de sus componentes. El acto de votar tiene carácter personal e intransferible, por lo que nadie puede ser representado por otra persona (salvo asistencia por persona de confianza si no sabe leer o por discapacidad).',
+          officialRef: 'Manual Oficial, págs. 8-9 · Lectura Fácil, págs. 28-31'
+        },
+        {
+          id: 'vot-midni',
+          title: 'Cómo validar el DNI digital con la App MiDNI',
+          badge: 'Novedad 2026',
+          badgeType: 'info',
+          steps: [
+            'La persona debe abrir la aplicación oficial MiDNI delante de la Mesa en ese instante.',
+            'La app genera un código QR temporal certificado por la Policía Nacional. ❌ NO valen capturas de pantalla ni códigos QR guardados de antes.',
+            'Un miembro de la Mesa escanea ese código QR con el dispositivo móvil de la Mesa (que lleva el verificador QR oficial de MiDNI) para confirmar la identidad de forma segura.'
+          ],
+          officialText: 'En el caso de que alguna persona, en el momento de votar, desee identificarse mediante la aplicación MiDNI con su teléfono móvil, únicamente podrá hacerlo abriendo delante de la Mesa la aplicación y obteniendo en ese momento el código QR temporal generado por Policía Nacional, que certifica la autenticidad de los datos.',
+          officialRef: 'Manual Oficial, págs. 7 y 8 · Lectura Fácil, págs. 29-30'
+        },
+        {
+          id: 'vot-excepciones',
+          title: 'Excepciones del censo: quién SÍ y quién NO vota',
+          badge: 'Atención',
+          badgeType: 'danger',
+          steps: [
+            '❌ NO pueden votar aunque estén en el censo: personas con "C" delante del nombre (o en el apéndice de voto por correo) e interventores acreditados en OTRA Mesa (tendrás copia de su nombramiento). Votar dos veces es delito electoral.',
+            '❌ NO vale la Tarjeta Censal que llega a casa: es solo informativa. Si no figura en el censo, no puede votar con ella.',
+            '✅ SÍ pueden votar sin estar en la lista: quienes presenten Certificación Censal Específica de ALTA (original o fax enviado por el Ayuntamiento) o Sentencia Judicial favorable. Quédate el documento para el Sobre nº 1 y súmalo en el Acta de Escrutinio y Acta de Sesión.',
+            'ℹ️ Certificación Censal de Corrección de Errores (apellido, dirección): permite identificar a alguien que ya está en el censo. NO suma un elector nuevo: anótala en el Acta de Sesión (epígrafe 3), pero NO cambia el Total de Electores.'
+          ],
+          officialText: 'Ninguna persona podrá votar en la Mesa si no está incluida en las listas del censo. Excepciones únicas: certificación censal específica de alta (original o fax vía Ayuntamiento), sentencia judicial que reconozca el derecho a votar en la Mesa, e interventores acreditados ante la Mesa (al cierre, en "Voto de la Mesa"). La certificación censal NO ES la tarjeta censal ni el certificado de inscripción del voto por correo.',
+          officialRef: 'Manual Oficial, págs. 8-9 y 24-25 · Lectura Fácil, págs. 31-33 y 66'
+        },
+        {
+          id: 'vot-papeletas',
+          title: 'Vigilancia de papeletas y prórroga por interrupción',
+          badge: 'Orden jornada',
+          badgeType: 'warn',
+          steps: [
+            'Comprueba periódicamente que en la cabina o mesa auxiliar no faltan papeletas de ninguna candidatura.',
+            'Si faltan papeletas de un partido y su representante no puede reponerlas al instante: INTERRUMPE la votación y llama inmediatamente a la Junta Electoral de Zona.',
+            'Anota la hora exacta de inicio y fin de la interrupción (usa la Calculadora de Prórroga en Asistentes). La votación se prorroga después de las 20:00 exactamente el tiempo que estuvo parada (máximo 1 hora).',
+            'Si la interrupción supera 1 hora o es imposible continuar: consulta a la Mesa (y a la JEZ si es posible) para valorar la SUSPENSIÓN (ver sección S.O.S.).'
+          ],
+          officialText: 'La votación debe INTERRUMPIRSE cuando la Mesa advierta la ausencia de papeletas de alguna candidatura y no pueda suplirla mediante papeletas suministradas por quien represente a la correspondiente candidatura. La interrupción no puede durar más de una hora y la votación se prorrogará tanto tiempo como hubiera estado interrumpida.',
+          officialRef: 'Manual Oficial, págs. 5 y 23-24 · Lectura Fácil, págs. 33-35'
+        }
+      ]
+    },
+    {
+      id: 'escrutinio',
+      shortTitle: 'Cierre y Escrutinio',
+      timeRange: '20:00+',
+      title: 'Cierre, voto por correo, voto de la Mesa y escrutinio',
+      summary: 'Sigue el orden estricto sin saltarte ningún paso: 1) Cierre, 2) Voto por correo, 3) Voto de Mesa e interventores, 4) Firma lista numerada, 5) Escrutinio (1º Congreso → 2º Senado), 6) Actas.',
+      checklistId: 'chk_escrutinio',
+      checklistTitle: 'Secuencia obligatoria a partir de las 20:00',
+      checklist: [
+        { id: 'e1', label: '1. Anunciar cierre a las 20:00 (o al terminar prórroga)', note: 'Dejar votar a quienes ya estén dentro del local o en el acceso; después nadie más.' },
+        { id: 'e2', label: '2. Introducir Voto por Correo (sin abrir sobres de votación)', note: 'Comprobar certificado de inscripción + censo + anotar en lista numerada.' },
+        { id: 'e3', label: '3. Voto de la Mesa e interventores acreditados con derecho', note: 'Anotar Sección y Mesa de origen si el interventor no está censado aquí.' },
+        { id: 'e4', label: '4. Firmar la Lista Numerada de Votantes', note: 'Vocales e interventores firman al margen de cada hoja y bajo el último nombre.' },
+        { id: 'e5', label: '5. Escrutinio 1º CONGRESO (sobres blancos) y conservar sobres', note: 'Comprobar cuadre: nº sobres = nº votantes. Firmar y apartar nulas/reclamadas.' },
+        { id: 'e6', label: '6. Escrutinio 2º SENADO (sobres sepia) con plantilla auxiliar', note: 'Comprobar límite de candidatos por circunscripción. Firmar y apartar nulas/reclamadas.' },
+        { id: 'e7', label: '7. Preguntar por protestas y destruir papeletas válidas', note: 'Delante del público. NUNCA destruir papeletas nulas ni reclamadas.' },
+        { id: 'e8', label: '8. Anunciar en voz alta los 6 datos de resultados', note: 'Censo, altas/sentencias, votantes, nulos, blancos y votos por candidatura/candidato.' },
+        { id: 'e9', label: '9. Cumplimentar y firmar Actas de Escrutinio (Congreso y Senado)', note: 'Original en entrada del local; 1ª copia al Representante Adm.; luego 1/candidatura.' },
+        { id: 'e10', label: '10. Cumplimentar y firmar Actas de Sesión (Congreso y Senado)', note: 'Incluir incidencias, reclamaciones, votos particulares y unir papeletas nulas/reclamadas.' }
+      ],
+      blocks: [
+        {
+          id: 'esc-correo',
+          title: 'Paso A · Voto por correo (reglas críticas)',
+          badge: 'No abrir sobre voto',
+          badgeType: 'danger',
+          steps: [
+            '1º Abre UNO A UNO los sobres grandes remitidos a la Presidencia. ⚠️ EL SOBRE DE VOTACIÓN INTERIOR NO SE ABRE.',
+            '2º Comprueba que dentro viene el Certificado de Inscripción en el Censo y el/los sobre(s) de votación.',
+            'Si FALTA el certificado de inscripción: DESTRUYE el sobre y toda su documentación. No se mete en la urna ni cuenta como válido, blanco o nulo.',
+            'Si viene del extranjero con una «Solicitud de reintegro de gastos»: guárdala aparte para incluirla en el Sobre nº 1.',
+            '3º Comprueba que la persona figura en el censo de la Mesa → 4º Introduce los sobres en sus urnas → 5º Anota al votante en la Lista Numerada.'
+          ],
+          officialText: 'Si falta el certificado de inscripción en el censo, debe destruirse el sobre y toda la documentación que contiene, ya que no puede considerarse ni como voto válido ni como voto nulo. Si en el sobre remitido desde el extranjero encuentra una "solicitud de reintegro de gastos", deberá introducirla en el sobre nº 1.',
+          officialRef: 'Manual Oficial, pág. 10 · Lectura Fácil, págs. 36-37'
+        },
+        {
+          id: 'esc-mesavoto',
+          title: 'Paso B · Voto de la Mesa, interventores y firma de lista',
+          badge: 'JEC 1/2019',
+          badgeType: 'info',
+          steps: [
+            'Votan Presidencia, Vocalías e Interventores/as acreditados ante esta Mesa que tengan derecho.',
+            'Regla de circunscripción para interventores: en la Península deben estar censados en cualquier Mesa de la misma PROVINCIA; en las Islas (Gran Canaria, Tenerife, Fuerteventura, La Gomera, El Hierro, Lanzarote, La Palma, Mallorca, Menorca, Ibiza y Formentera) deben estar censados en la misma ISLA. Si no, solo podían votar por correo.',
+            'Si un interventor no está censado en esta Mesa, anota en la Lista Numerada la Sección y Mesa que figura en su nombramiento.',
+            'Terminado el voto de la Mesa, Vocales e Interventores firman la Lista Numerada al margen de cada hoja y justo debajo del último nombre escrito.'
+          ],
+          officialText: 'Instrucción 1/2019 de la Junta Electoral Central, de 23 de enero: "El voto de los interventores deberá hacerse en la Mesa ante la que estén acreditados cuando dicha Mesa forme parte de la circunscripción electoral en la que le corresponda votar en todos los procesos electorales convocados, debiendo en cambio hacerlo por correspondencia en todos ellos si en alguno de dichos procesos no se da esa circunstancia."',
+          officialRef: 'Manual Oficial, págs. 10-11 y 20 · Lectura Fácil, pág. 37'
+        },
+        {
+          id: 'esc-recuento',
+          title: 'Paso C · Recuento, protestas y destrucción de papeletas',
+          badge: '1º Congreso · 2º Senado',
+          badgeType: 'brand',
+          steps: [
+            'El escrutinio es PÚBLICO y NO puede suspenderse hasta contar todos los votos. Orden obligatorio: 1º Congreso de los Diputados → 2º Senado.',
+            'La Presidencia saca los sobres uno a uno, abre, lee la papeleta en voz alta y la muestra a vocales, interventores y apoderados.',
+            'Conserva todos los sobres abiertos para comprobar al acabar que el número de sobres coincide exactamente con la Lista Numerada de Votantes.',
+            'Pregunta si hay protestas o reclamaciones: la Mesa resuelve por MAYORÍA de sus 3 miembros (Presidencia y 2 Vocalías). El público asistente NO puede reclamar.',
+            'Destruye las papeletas válidas delante del público. ⚠️ NO DESTRUYAS las papeletas NULAS ni las RECLAMADAS: cada integrante de la Mesa las firma, se unen al Acta de Sesión y se meten en el Sobre nº 1.'
+          ],
+          officialText: 'Los votantes son quienes efectivamente han entregado su voto. Su número no puede ser mayor que el de personas incluidas en la lista del censo, sumando a estas, si ese ha sido el caso, interventores no censados que hayan votado en la Mesa y personas que hayan acudido con certificación censal de alta o sentencia judicial.',
+          officialRef: 'Manual Oficial, págs. 11-13 y 26 · Lectura Fácil, págs. 37-43'
+        },
+        {
+          id: 'esc-actas',
+          title: 'Paso D · Anuncio, Acta de Escrutinio y Acta de Sesión',
+          badge: 'Reparto copias',
+          badgeType: 'ok',
+          steps: [
+            'Anuncia en voz alta los 6 datos: 1) Electores del censo, 2) Altas/sentencias, 3) Total votantes, 4) Votos nulos, 5) Votos en blanco, 6) Votos de cada candidatura (Congreso) o cada candidato/a (Senado).',
+            'Acta de Escrutinio (una de Congreso y otra de Senado): firman Mesa e interventores. Coloca el ORIGINAL en la entrada del local. Entrega la 1ª copia al Representante de la Administración (¡primero siempre!). Después entrega copias a partidos/interventores/apoderados/candidatos (solo 1 copia por candidatura).',
+            'Acta de Sesión (una de Congreso y otra de Senado): recoge resultados, reclamaciones/resoluciones, votos particulares e incidentes (con nombre y apellidos de causantes). Firman Mesa e interventores y se entregan copias a quienes las pidan.'
+          ],
+          officialText: 'Entrega de copias del Acta de Escrutinio por orden: 1) En primer lugar, a la persona designada como representante de la Administración, para facilitar información provisional. 2) Después, a representantes de candidatura, interventores, apoderados y candidatos que lo soliciten (solo 1 copia por candidatura).',
+          officialRef: 'Manual Oficial, págs. 13-14 · Lectura Fácil, págs. 43-45'
+        }
+      ]
+    },
+    {
+      id: 'sobres',
+      shortTitle: 'Sobres 1, 2 y 3',
+      timeRange: 'Fin jornada',
+      title: 'Preparación, firma y entrega de la documentación',
+      summary: 'Numera los 3 sobres (S-5), reparte originales y copias con precisión, ciérralos con las firmas cruzando la solapa y recoge los recibos firmados (M.2).',
+      checklistId: 'chk_sobres',
+      checklistTitle: 'Checklist final de sobres y entregas',
+      checklist: [
+        { id: 's1', label: 'Numerar los 3 sobres (SOBRE 1, SOBRE 2 y SOBRE 3)', note: 'Rellenar en el exterior circunscripción, municipio, distrito, sección y mesa.' },
+        { id: 's2', label: 'SOBRE 1: Original del Acta de Constitución (único)', note: 'Es la primera hoja autocopiativa.' },
+        { id: 's3', label: 'SOBRE 1: Originales de las Actas de Sesión (Congreso y Senado)', note: 'Con papeletas nulas/reclamadas firmadas y unidas.' },
+        { id: 's4', label: 'SOBRE 1: Lista Numerada de Votantes + Listas del Censo utilizadas', note: 'Incluye apéndices del censo.' },
+        { id: 's5', label: 'SOBRE 1: Certificaciones censales, sentencias, credenciales interventores y reintegro gastos', note: 'Copias de nombramientos de interventores (u originales si no hubo copias) y solicitudes de reintegro del extranjero si las hubiera.' },
+        { id: 's6', label: 'SOBRE 2: Copia Acta Constitución + Copias Actas Sesión (Congreso y Senado)', note: 'Solo copias autocopiativas.' },
+        { id: 's7', label: 'SOBRE 3: Copia Acta Constitución + Copias Actas Sesión (Congreso y Senado)', note: 'Solo copias autocopiativas.' },
+        { id: 's8', label: 'Cerrar los 3 sobres y FIRMAR CRUZANDO LAS SOLAPAS', note: 'Firman Presidencia, Vocales e Interventores.' },
+        { id: 's9', label: 'Entregar Sobres 1 y 2 al Juez/a y guardar Recibo firmado (M.2)', note: 'Acude Presidencia (+ vocal/interventores opcionales + Fuerza Pública) al Tribunal de Instancia / Oficina de Justicia.' },
+        { id: 's10', label: 'Vocal entrega Sobre 3 a Correos y guarda Recibo firmado (M.2)', note: 'Al menos 1 vocal espera en el local hasta que llegue el empleado/a de Correos.' }
+      ],
+      envelopes: [
+        {
+          number: 'SOBRE Nº 1',
+          dest: 'Tribunal de Instancia / Oficina de Justicia (Juez/a)',
+          who: 'Entrega Presidencia (+ vocal e interventores si desean + Fuerza Pública)',
+          items: [
+            'Original del Acta de Constitución de la Mesa (documento único).',
+            'Originales de las Actas de Sesión (Congreso y Senado).',
+            'Lista numerada de votantes (firmada en todas sus hojas).',
+            'Papeletas nulas y papeletas objeto de reclamación (firmadas por toda la Mesa).',
+            'Listas del censo electoral utilizadas (+ apéndices).',
+            'Certificaciones censales y/o sentencias judiciales aportadas.',
+            'Copias de nombramientos de interventores/as (o los originales si no se recibieron copias).',
+            'Solicitudes de reintegro de gastos del voto por correo (si las hubiera).'
+          ]
+        },
+        {
+          number: 'SOBRE Nº 2',
+          dest: 'Tribunal de Instancia / Oficina de Justicia (Juez/a)',
+          who: 'Se entrega junto con el Sobre nº 1 · El Juez/a firma Recibo M.2 (sobres 1 y 2)',
+          items: [
+            'Copia del Acta de Constitución de la Mesa.',
+            'Copia de las Actas de Sesión (Congreso y Senado).'
+          ]
+        },
+        {
+          number: 'SOBRE Nº 3',
+          dest: 'Empleado o empleada del Servicio de Correos',
+          who: 'Al menos 1 vocal espera en el local electoral · Correos firma Recibo M.2 (sobre 3)',
+          items: [
+            'Copia del Acta de Constitución de la Mesa.',
+            'Copia de las Actas de Sesión (Congreso y Senado).'
+          ]
+        }
+      ],
+      blocks: [
+        {
+          id: 'sob-cierre',
+          title: 'Cierre, firmas y fin de funciones',
+          badge: 'Recibos M.2',
+          badgeType: 'ok',
+          steps: [
+            'Presidencia, vocales e interventores firman los 3 sobres de forma que sus firmas crucen las solapas (garantía de que nadie los abre después).',
+            'La Fuerza Pública (Policía o Guardia Civil) acompañará y, si hace falta, facilitará el desplazamiento de Presidencia al Tribunal de Instancia o a la Oficina de Justicia en el municipio (antes Juzgado de Paz).',
+            'Al recibir el recibo firmado por el Juez/a (Sobres 1 y 2), finalizan las funciones de quienes acudieron. Al recibir el recibo firmado por Correos (Sobre 3), finalizan las funciones de quien quedó en el local.'
+          ],
+          officialText: 'La Presidencia debe entregar los sobres 1 y 2 en el Tribunal de Instancia o la Oficina de Justicia en el municipio que asista al juez o la jueza de paz dentro de cuya demarcación esté situada la Mesa. El Juez o Jueza firmará el correspondiente recibo (Modelo M.2). Uno o una de los vocales, al menos, debe permanecer en el local electoral hasta que se efectúe la entrega del sobre número 3 al empleado o empleada del servicio de correos, que firmará el correspondiente recibo.',
+          officialRef: 'Manual Oficial, págs. 14-16 y 31 · Lectura Fácil, págs. 46-48'
+        }
+      ]
+    }
+  ],
+
+  /* ========================================================================
+     2. ÁRBOL DE DECISIÓN: "¿PUEDE VOTAR ESTA PERSONA?"
+     ======================================================================== */
+  voterDecision: {
+    start: {
+      question: 'Paso 1 · ¿Qué documento de identidad presenta?',
+      hint: 'Los documentos originales con foto valen aunque estén caducados. Nunca valen fotocopias.',
+      options: [
+        {
+          label: 'DNI, Pasaporte o Carné de conducir ORIGINAL (con foto)',
+          sub: 'Incluso si está caducado.',
+          next: 'censo'
+        },
+        {
+          label: 'App oficial MiDNI en su móvil (código QR en directo)',
+          sub: 'Abre la app delante de la Mesa y el móvil de la Mesa valida el QR.',
+          next: 'censo'
+        },
+        {
+          label: 'Fotocopia del DNI, foto en el móvil o captura de QR MiDNI',
+          sub: 'No trae documento físico original ni genera QR en directo.',
+          verdict: {
+            status: 'danger',
+            title: 'NO PUEDE VOTAR todavía',
+            summary: 'Las fotocopias, fotos del DNI y capturas guardadas de MiDNI NO son válidas.',
+            actions: [
+              'Indícale con amabilidad que debe presentar el DNI, Pasaporte o Carné de conducir original (aunque esté caducado), o abrir la app MiDNI en directo.',
+              'Si no puede acreditarse y exige justificante, puedes emitir Certificado (M.3) indicando motivo: "no identificarse correctamente".'
+            ],
+            ref: 'Manual Oficial, págs. 7-8 y 30'
+          }
+        }
+      ]
+    },
+    censo: {
+      question: 'Paso 2 · ¿Cómo aparece en la Lista del Censo (y Apéndices)?',
+      hint: 'Comprueba siempre tanto la lista principal como los posibles apéndices de última hora.',
+      options: [
+        {
+          label: 'Aparece en el censo SIN marca "C" y NO es interventor en otra Mesa',
+          sub: 'Caso normal.',
+          verdict: {
+            status: 'ok',
+            title: 'SÍ PUEDE VOTAR',
+            summary: 'Cumple todos los requisitos para votar normalmente.',
+            actions: [
+              'Recoge el sobre cerrado, di su nombre en voz alta y añade «vota», devuélvelo para que lo meta en la urna.',
+              'Apunta nombre, apellidos y su número en el censo en la Lista Numerada de Votantes.',
+              'Si se abstiene en una de las dos elecciones, marca "X" en esa columna (no podrá volver más tarde).'
+            ],
+            ref: 'Manual Oficial, págs. 8-9'
+          }
+        },
+        {
+          label: 'Tiene una "C" delante del nombre (o está en apéndice de voto por correo)',
+          sub: 'Solicitó el voto por correo.',
+          verdict: {
+            status: 'danger',
+            title: 'NO PUEDE VOTAR presencialmente',
+            summary: 'Quien ha solicitado el voto por correo NO puede votar en la Mesa en ningún caso (aunque diga que no llegó a enviarlo).',
+            actions: [
+              'Explícale que la ley prohíbe el voto presencial una vez solicitado el voto por correo para evitar el doble voto.',
+              'Si lo solicita, entrégale un Certificado (M.3) indicando el motivo.'
+            ],
+            ref: 'Manual Oficial, págs. 5, 9 y 25 · Lectura Fácil, págs. 22 y 66'
+          }
+        },
+        {
+          label: 'Aparece en el censo, pero tenemos copia de su nombramiento como INTERVENTOR en OTRA Mesa',
+          sub: 'Consta entre la documentación electoral de la Mesa.',
+          verdict: {
+            status: 'danger',
+            title: 'NO PUEDE VOTAR en esta Mesa',
+            summary: 'Debe votar en la Mesa donde está acreditado como interventor (o por correo si corresponde).',
+            actions: [
+              'Muéstrale que consta la copia de su acreditación en otra Mesa.',
+              'Recuerda: votar dos veces en la misma elección constituye delito electoral.'
+            ],
+            ref: 'Manual Oficial, págs. 6 y 25 · Lectura Fácil, pág. 66'
+          }
+        },
+        {
+          label: 'NO aparece en el censo (o hay un error en sus apellidos/datos)',
+          sub: 'Comprobar si aporta un documento oficial adicional.',
+          next: 'no_censo'
+        }
+      ]
+    },
+    no_censo: {
+      question: 'Paso 3 · ¿Qué documento adicional trae la persona?',
+      hint: 'Distingue con mucho cuidado entre Tarjeta Censal y Certificación Censal Específica.',
+      options: [
+        {
+          label: 'Certificación Censal Específica de ALTA (original o fax vía Ayuntamiento)',
+          sub: 'Expedida por la Oficina del Censo Electoral (OCE) para esta Mesa.',
+          verdict: {
+            status: 'ok',
+            title: 'SÍ PUEDE VOTAR (Alta excepcional)',
+            summary: 'Documento válido para votar aunque no figure en la lista del censo.',
+            actions: [
+              'Anótale en la Lista Numerada indicando que aporta "Certificación censal de alta".',
+              'QUÉDATE el documento para guardarlo en el SOBRE Nº 1.',
+              'Súmalo al contador de "Certificaciones de alta" en el Acta de Escrutinio y Acta de Sesión (aumenta el Total Electores).'
+            ],
+            ref: 'Manual Oficial, págs. 8, 24-25 y 32 · Lectura Fácil, págs. 32-33'
+          }
+        },
+        {
+          label: 'Sentencia Judicial que reconoce su derecho a votar en esta Mesa',
+          sub: 'Resolución dictada por un Juez o Jueza.',
+          verdict: {
+            status: 'ok',
+            title: 'SÍ PUEDE VOTAR (Sentencia judicial)',
+            summary: 'Debe permitírsele votar de inmediato.',
+            actions: [
+              'Anótale en la Lista Numerada indicando que aporta "Sentencia judicial".',
+              'QUÉDATE la sentencia para guardarla en el SOBRE Nº 1.',
+              'Contabilízala en el Acta de Escrutinio y Acta de Sesión (aumenta el Total Electores).'
+            ],
+            ref: 'Manual Oficial, págs. 9 y 24-25 · Lectura Fácil, págs. 31 y 33'
+          }
+        },
+        {
+          label: 'Certificación Censal de CORRECCIÓN DE ERRORES',
+          sub: 'Corrige apellido, DNI o dirección de alguien que ya figura en el censo.',
+          verdict: {
+            status: 'ok',
+            title: 'SÍ PUEDE VOTAR (Corrección de datos)',
+            summary: 'Permite identificarle en la lista del censo sin añadir un elector nuevo.',
+            actions: [
+              'Localízale en la lista del censo y procede a su votación normal.',
+              'Guarda la certificación en el SOBRE Nº 1.',
+              'Anótala únicamente en el epígrafe "De corrección de errores materiales" del Acta de Sesión (NO altera el Total de Electores).'
+            ],
+            ref: 'Manual Oficial, págs. 25 y 32'
+          }
+        },
+        {
+          label: 'Solo trae la Tarjeta Censal (la postal informativa que llega a casa) o nada',
+          sub: 'O trae un Certificado de Inscripción que solo sirve para voto por correo.',
+          verdict: {
+            status: 'danger',
+            title: 'NO PUEDE VOTAR en esta Mesa',
+            summary: 'La Tarjeta Censal NO sustituye a la lista del censo ni a la Certificación de Alta.',
+            actions: [
+              'Revisa primero el Callejero por si le corresponde otra Mesa del mismo colegio.',
+              'Explícale que la tarjeta censal es meramente informativa y que solo puede votar aquí si figura en el censo o trae Certificación de Alta de la OCE / Sentencia Judicial.',
+              'Si lo pide, entrégale Certificado (M.3) marcando "no se le permitió votar por no estar inscrito en el censo electoral".'
+            ],
+            ref: 'Manual Oficial, págs. 8, 25 y 32 · Lectura Fácil, pág. 32'
+          }
+        },
+        {
+          label: 'Es INTERVENTOR/A acreditado ante ESTA Mesa (pero censado en otra)',
+          sub: 'Acreditado en esta Mesa (incluso si llegó después de las 08:30).',
+          verdict: {
+            status: 'warn',
+            title: 'VOTA A LAS 20:00 (en "Voto de la Mesa")',
+            summary: 'Solo si está censado en la misma provincia (Península) o misma isla (archipiélagos).',
+            actions: [
+              'No vota durante el día, sino al cierre tras el voto por correo, junto con la Mesa.',
+              'Comprueba en su nombramiento que su censo pertenece a la misma circunscripción en ambos procesos (Instrucción JEC 1/2019).',
+              'Al anotarle en la Lista Numerada, indica su Sección y Mesa de origen (dato en su nombramiento) y contabilízalo en el apartado B) Interventores no censados.'
+            ],
+            ref: 'Manual Oficial, págs. 10-11 y 24'
+          }
+        }
+      ]
+    }
+  },
+
+  /* ========================================================================
+     3. CLASIFICADOR DE VOTOS (VÁLIDO / BLANCO / NULO)
+     ======================================================================== */
+  voteCases: [
+    {
+      id: 'vc1',
+      chamber: 'ambas',
+      verdict: 'blanco',
+      title: 'Sobre oficial vacío (sin papeleta dentro)',
+      explanation: 'Se cuenta como VOTO EN BLANCO en el acta.',
+      keepBallot: false,
+      ref: 'Manual Oficial, pág. 12'
+    },
+    {
+      id: 'vc2',
+      chamber: 'ambas',
+      verdict: 'blanco',
+      title: 'Papeleta de una candidatura legalmente retirada',
+      explanation: 'Se cuenta como VOTO EN BLANCO.',
+      keepBallot: false,
+      ref: 'Manual Oficial, pág. 12'
+    },
+    {
+      id: 'vc3',
+      chamber: 'senado',
+      verdict: 'blanco',
+      title: 'Papeleta sepia del Senado SIN ningún candidato marcado',
+      explanation: 'Si no tiene ninguna X ni señal en ningún candidato, es VOTO EN BLANCO.',
+      keepBallot: false,
+      ref: 'Manual Oficial, pág. 12 · Lectura Fácil, pág. 39'
+    },
+    {
+      id: 'vc4',
+      chamber: 'congreso',
+      verdict: 'valido',
+      title: 'Sobre con 2 o más papeletas del MISMO partido',
+      explanation: 'Es VÁLIDO y cuenta como UN SOLO voto para esa candidatura.',
+      keepBallot: false,
+      ref: 'Manual Oficial, pág. 12 · Lectura Fácil, pág. 39'
+    },
+    {
+      id: 'vc5',
+      chamber: 'congreso',
+      verdict: 'nulo',
+      title: 'Sobre con papeletas de DISTINTAS candidaturas',
+      explanation: 'Es VOTO NULO. No destruir: firmar toda la Mesa y guardar para el Sobre nº 1.',
+      keepBallot: true,
+      ref: 'Manual Oficial, pág. 12 · Lectura Fácil, pág. 39'
+    },
+    {
+      id: 'vc6',
+      chamber: 'ambas',
+      verdict: 'valido',
+      title: 'Pequeña señal, cruz o aspa al lado de un candidato/a',
+      explanation: 'Es VÁLIDO si no altera la configuración de la papeleta ni expresa reproche o crítica hacia candidatos o partido.',
+      keepBallot: false,
+      ref: 'Manual Oficial, págs. 12-13 · Lectura Fácil, pág. 41'
+    },
+    {
+      id: 'vc7',
+      chamber: 'ambas',
+      verdict: 'nulo',
+      title: 'Nombres tachados, añadidos, orden cambiado, frases o dibujos',
+      explanation: 'Cualquier alteración voluntaria o expresión/leyenda en la papeleta o en el sobre hace el voto NULO. Firmar y guardar para Sobre nº 1.',
+      keepBallot: true,
+      ref: 'Manual Oficial, pág. 12 · Lectura Fácil, págs. 40-41'
+    },
+    {
+      id: 'vc8',
+      chamber: 'ambas',
+      verdict: 'nulo',
+      title: 'Papeleta sin sobre o en sobre/papeleta no oficial',
+      explanation: 'Es VOTO NULO. Firmar toda la Mesa y guardar para Sobre nº 1.',
+      keepBallot: true,
+      ref: 'Manual Oficial, pág. 12'
+    },
+    {
+      id: 'vc9',
+      chamber: 'senado',
+      verdict: 'nulo',
+      dynamicSenateLimit: true,
+      title: 'Papeleta del Senado con más candidatos marcados de los permitidos',
+      explanation: 'Superar el límite de la circunscripción anula toda la papeleta. Firmar y guardar para Sobre nº 1.',
+      keepBallot: true,
+      ref: 'Manual Oficial, pág. 12 · Lectura Fácil, págs. 13-14 y 40'
+    },
+    {
+      id: 'vc10',
+      chamber: 'senado',
+      verdict: 'valido',
+      dynamicSenateValid: true,
+      title: 'Candidatos marcados de distintos partidos (dentro del límite)',
+      explanation: 'Es totalmente VÁLIDO marcar candidatos de un mismo partido o de partidos diferentes sin superar el máximo permitido.',
+      keepBallot: false,
+      ref: 'Lectura Fácil, págs. 13-14'
+    }
+  ],
+
+  /* ========================================================================
+     4. INCIDENCIAS S.O.S. (PARTE II DEL MANUAL)
+     ======================================================================== */
+  incidents: [
+    {
+      id: 'inc-falta-miembros',
+      stage: 'antes',
+      stageLabel: 'Antes de las 09:00',
+      urgency: 'alta',
+      title: 'Faltan Presidencia, Vocales o suplentes a las 08:00',
+      quickAction: 'Si falta Presidencia y sus suplentes → asume 1º Vocal (su puesto pasa a su suplente). Si aún faltan personas para llegar a 3 → avisar inmediatamente a la Junta Electoral de Zona.',
+      steps: [
+        'Orden de sustitución: cada titular es sustituido por su 1º o 2º suplente. Si falta Presidencia y sus dos suplentes, asume Vocal 1º (y la vocalía pasa al suplente de Vocal 1º).',
+        'Si no se reúnen 3 miembros: las personas presentes (o la Autoridad Gubernativa) comunican lo ocurrido a la JEZ y envían declaración escrita por correo certificado.',
+        'La JEZ designará a quienes formen la Mesa, pudiendo ordenar que la integre cualquier votante presente en el local (18-70 años, que sepa leer y escribir).',
+        'Límite 10:00h: si a las 10:00 no se ha podido constituir, se comunica a la JEZ, que convocará nueva votación en los 2 días siguientes (lunes o martes) fijando aviso en la puerta.'
+      ],
+      officialRef: 'Manual Oficial, pág. 22 · Lectura Fácil, págs. 18 y 63-64'
+    },
+    {
+      id: 'inc-material',
+      stage: 'antes',
+      stageLabel: 'Antes de las 09:00',
+      urgency: 'media',
+      title: 'Falta material, urna deteriorada, precinto roto o faltan kits Braille',
+      quickAction: 'Llama inmediatamente a la Junta Electoral de Zona (teléfono facilitado por la Representante de la Administración).',
+      steps: [
+        'Comunica cualquier falta o defecto de material en el acto a la JEZ para suministro o sustitución.',
+        'Urna con precinto roto: si no se obtiene precinto nuevo, la Presidencia debe asegurar el cierre de la urna con cualquier medio a su alcance.',
+        'Kits en Braille: si falta algún kit del listado de personas ciegas/discapacidad visual, comunícalo a la JEZ ANTES de las 09:00.'
+      ],
+      officialRef: 'Manual Oficial, págs. 4, 7 y 22 · Lectura Fácil, págs. 21, 24 y 64'
+    },
+    {
+      id: 'inc-interventores',
+      stage: 'antes',
+      stageLabel: 'Antes de las 09:00',
+      urgency: 'media',
+      title: 'Problemas con interventores (sin copias, dudas de identidad o llegan tarde)',
+      quickAction: 'Si faltan copias o hay dudas y lo exigen: dales posesión y anótalo en el Acta de Constitución. Si llegan después de las 08:30: NO posesión, SÍ votan al cierre si corresponde.',
+      steps: [
+        'Falta de copias / dudas de autenticidad o identidad: da posesión del cargo si así lo exigen, anota la incidencia en el Acta de Constitución para esclarecimiento posterior y conserva sus nombramientos originales para el Sobre nº 1 si faltaban copias.',
+        'Más de 2 interventores de una misma candidatura: solo se da posesión a los 2 primeros que presentaron credenciales.',
+        'Llegada posterior a las 08:30 (acta ya confeccionada): NO se les da posesión, pero sí pueden votar en la Mesa a las 20:00 si cumplen requisitos de circunscripción.',
+        'Protesta por demora en copia del Acta de Constitución: se extiende por duplicado firmada por quien reclama (1 ejemplar al expediente electoral y 1 para remitir a la Junta Electoral).'
+      ],
+      officialRef: 'Manual Oficial, pág. 23 · Lectura Fácil, págs. 64-65'
+    },
+    {
+      id: 'inc-papeletas',
+      stage: 'durante',
+      stageLabel: 'Durante la votación',
+      urgency: 'critica',
+      title: 'Se agotan las papeletas de una candidatura (Interrupción / Suspensión)',
+      quickAction: 'INTERRUMPE la votación al instante y llama a la JEZ. Máximo 1 hora → prorroga el cierre el tiempo exacto. Más de 1 hora → posible SUSPENSIÓN y destrucción de urnas.',
+      steps: [
+        'Primero comprueba si un representante/interventor/apoderado de esa candidatura puede suministrar papeletas en el acto.',
+        'Si no es posible: INTERRUMPE la votación inmediatamente y avisa por teléfono a la JEZ para suministro urgente. Registra la hora en la Calculadora de Prórroga.',
+        'Si se reanuda en ≤ 1 hora: el cierre de esta Mesa (solo esta Mesa) se prorroga exactamente el tiempo interrumpido (ej.: 30 min parada → cierre a las 20:30).',
+        'Si supera 1 hora o hay causa que impide continuar: puedes SUSPENDER la votación tras recabar el parecer de toda la Mesa y, si es posible, consultar a la JEZ.',
+        'En caso de SUSPENSIÓN: redacta escrito razonado → ordena DESTRUIR todas las papeletas depositadas en las urnas → envía copia del escrito inmediatamente a la Junta Electoral Provincial (en mano o correo certificado) → la JEZ convocará nueva votación en los 2 días siguientes.'
+      ],
+      officialRef: 'Manual Oficial, págs. 23-24 · Lectura Fácil, págs. 33-35 y 65-66'
+    },
+    {
+      id: 'inc-voto-no-libre',
+      stage: 'durante',
+      stageLabel: 'Durante la votación',
+      urgency: 'alta',
+      title: 'Sospecha de que una persona con discapacidad no vota de forma libre',
+      quickAction: 'NUNCA impidas que deposite su voto en la urna. Hazlo constar en el Acta de Sesión indicando ÚNICAMENTE su número de DNI (nunca su nombre).',
+      steps: [
+        'Las personas con discapacidad son autónomas y ninguna discapacidad impide ejercer el derecho al voto. Pueden ir acompañadas por una persona de su confianza.',
+        'Si algún miembro de la Mesa, interventor o apoderado considera que el voto no se ejerce de forma consciente, libre y voluntaria: NO se puede impedir que meta el sobre en la urna.',
+        'Se hace constar dicha manifestación en el Acta de Sesión.',
+        '⚠️ Protección de datos (Instrucción JEC 7/2019): identifica al elector ÚNICAMENTE por su número de DNI o documento identificativo aportado, nunca por su nombre y apellidos.'
+      ],
+      officialRef: 'Manual Oficial, págs. 17-18 (Instrucción JEC 7/2019) · Lectura Fácil, págs. 34 y 59'
+    },
+    {
+      id: 'inc-doble-voto',
+      stage: 'durante',
+      stageLabel: 'Durante la votación',
+      urgency: 'alta',
+      title: 'Votante por correo ("C") o interventor de otra Mesa intenta votar aquí',
+      quickAction: 'Prohibido votar presencialmente. Votar dos veces es delito electoral.',
+      steps: [
+        'Persona con "C" en el censo o en el apéndice de voto por correo: NO puede votar presencialmente en la Mesa, aunque diga que no envió el sobre.',
+        'Persona con copia de nombramiento como interventor en otra Mesa: NO puede votar aquí, debe votar en la Mesa donde ejerce la intervención.',
+        'Si insiste o crea incidente, hazlo constar en el Acta de Sesión con su nombre y apellidos y, si fuera necesario, recaba auxilio de los Agentes de la Autoridad.'
+      ],
+      officialRef: 'Manual Oficial, págs. 5-6 y 25 · Lectura Fácil, pág. 66'
+    },
+    {
+      id: 'inc-reclamacion',
+      stage: 'durante',
+      stageLabel: 'Durante la votación',
+      urgency: 'media',
+      title: 'Alguien discute, formula consultas improcedentes o altera el orden público',
+      quickAction: 'El electorado solo puede reclamar sobre identidad o negativa a votar. Invita a deponer actitud; si insiste, requiere a los Agentes de la Autoridad.',
+      steps: [
+        'La Presidencia tiene autoridad EXCLUSIVA de orden público dentro del local electoral (y alrededores).',
+        'No admitas consultas ajenas al ejercicio personal del voto ni de personas que no sean interventores/apoderados (el electorado puede dirigir consultas a la JEZ).',
+        'Las reclamaciones válidas se resuelven por mayoría de los miembros de la Mesa y se recogen en el Acta de Sesión.',
+        'Si alguien insiste, entorpece el acceso, hace propaganda o altera el orden: invítale primero a deponer su actitud; si continúa, requiere a los Agentes de la Autoridad para que abandone el local y anota el incidente con su nombre y apellidos en el Acta de Sesión.'
+      ],
+      officialRef: 'Manual Oficial, págs. 20-21 y 25-26 · Lectura Fácil, págs. 60 y 67'
+    },
+    {
+      id: 'inc-escrutinio',
+      stage: 'escrutinio',
+      stageLabel: 'Durante el escrutinio',
+      urgency: 'alta',
+      title: 'Protestas del público, dudas sobre papeletas o perturbación del recuento',
+      quickAction: 'El público NO puede reclamar ni protestar: ordena expulsión inmediata si entorpece. Notarios, candidatos y representantes SÍ pueden pedir ver una papeleta.',
+      steps: [
+        'El escrutinio es público y no puede suspenderse hasta contar todos los votos.',
+        'Quienes asisten como público NO pueden formular reclamación ni protesta. Si alguien perturba o entorpece, la Presidencia ordenará su expulsión inmediata (con apoyo policial si hace falta).',
+        'Si un notario/a, candidato/a o representante de candidatura tiene dudas sobre el contenido de una papeleta, SÍ puede pedirla para examinarla ante la Mesa.',
+        'Cualquier protesta formal de interventores/apoderados al final del recuento se resuelve por mayoría de la Mesa; si una papeleta es objeto de reclamación, NO se destruye (se firma por los 3 miembros y va al Sobre nº 1).'
+      ],
+      officialRef: 'Manual Oficial, págs. 13 y 26 · Lectura Fácil, págs. 42 y 68'
+    }
+  ],
+
+  /* ========================================================================
+     5. ACCESIBILIDAD Y ORDEN PÚBLICO
+     ======================================================================== */
+  accessibility: {
+    generalRules: [
+      'Trata a la persona con respeto y naturalidad (como a cualquier otra persona).',
+      'No presupongas que necesita ayuda: pregunta siempre antes de prestar apoyo.',
+      'Dirígete SIEMPRE a la persona con discapacidad, nunca solo a su acompañante o intérprete.',
+      'Respeta su autonomía, sus decisiones y el secreto del voto.',
+      'Puede ir acompañada de una persona de su elección si lo desea (por ejemplo si no sabe leer o necesita ayuda física para elegir/entregar el sobre).',
+      'Ninguna discapacidad puede ser motivo para impedir el derecho al voto.'
+    ],
+    profiles: [
+      {
+        id: 'acc-visual',
+        title: 'Persona ciega o con discapacidad visual (+ Kit Braille)',
+        tips: [
+          'Dirígete directamente a ella. No la agarres ni la empujes; pregúntale antes y, si pide acompañamiento, ofrécele tu brazo.',
+          'Si lleva perro guía o perro de asistencia, debe permanecer junto a ella en todo momento.',
+          'Protocolo Voto Accesible (Braille): 1) Comprueba su DNI en el listado Braille de la Mesa; 2) Entrégale su kit; 3) Facilítale el acceso al espacio habilitado (mesa y silla); 4) Cuando tenga el voto listo, vuelve a la Mesa y vota como el resto.',
+          'Puede llevarse el kit fuera del local y volver más tarde, o ser asistida por alguien de su confianza. Tras votar, es recomendable que se lleve el resto de documentación del kit para garantizar el secreto.'
+        ]
+      },
+      {
+        id: 'acc-sorda-signos',
+        title: 'Persona sorda usuaria de lengua de signos',
+        tips: [
+          'Llama su atención antes de hablar (p. ej., moviendo la mano). Sitúate frente a ella con contacto visual.',
+          'Si acude con intérprete de lengua de signos, habla siempre mirando a la persona sorda, no al intérprete.',
+          'Usa frases breves y claras; muestra visualmente los pasos (señala la urna) o usa notas escritas / transcripción móvil si es necesario.',
+          'Comprueba que ha identificado correctamente su Mesa, su turno y cómo introducir el sobre.'
+        ]
+      },
+      {
+        id: 'acc-sorda-oral',
+        title: 'Persona sorda que se comunica en lengua oral',
+        tips: [
+          'Habla de frente y vocaliza con normalidad. NO grites ni hables exageradamente despacio.',
+          'No te tapes la boca ni gires la cabeza mientras hablas para facilitar la lectura labial.',
+          'Si no ha entendido algo, repítelo con palabras más sencillas o escríbelo si hace falta.'
+        ]
+      },
+      {
+        id: 'acc-sordociega',
+        title: 'Persona sordociega',
+        tips: [
+          'Pregunta cómo prefiere comunicarse o recibir apoyo. Puede ir con una persona guía-intérprete.',
+          'Dirígete siempre a la persona sordociega.',
+          'Facilita los apoyos para orientarse y asegúrate de que localiza la Mesa, el espacio para preparar el voto y la urna.',
+          'Dale todo el tiempo necesario sin prisas.'
+        ]
+      },
+      {
+        id: 'acc-intelectual',
+        title: 'Persona con discapacidad intelectual o dificultades de comprensión',
+        tips: [
+          'Dirígete directamente a ella. Trátala como a una persona adulta, nunca la infantilices ni hables solo con su acompañante.',
+          'Usa frases cortas y sencillas. Explica los pasos uno a uno: 1) documento, 2) preparar voto, 3) entregar sobre, 4) introducir en urna.',
+          'Da tiempo suficiente para procesar y responder, y comprueba que ha comprendido. Respeta siempre su decisión.'
+        ]
+      },
+      {
+        id: 'acc-fisica',
+        title: 'Persona con discapacidad física o movilidad reducida',
+        tips: [
+          'Pregunta si necesita ayuda antes de intervenir.',
+          'Asegúrate de que no haya obstáculos (sillas, cables) en el acceso a la Mesa y las urnas.',
+          'NO toques ni manipules su silla de ruedas, muletas o productos de apoyo sin su permiso.',
+          'Facilita los ajustes necesarios para que pueda identificarse, preparar el voto e introducir el sobre con autonomía.'
+        ]
+      }
+    ]
+  },
+
+  publicOrder: {
+    allowedEntries: [
+      'Votantes y personas que deban prestarles asistencia si lo necesitan.',
+      'Representantes de las candidaturas.',
+      'Candidatos y candidatas.',
+      'Interventores e interventoras, apoderados y apoderadas.',
+      'Notarios y notarias.',
+      'Agentes de la Autoridad requeridos por la Presidencia.',
+      'Personas integrantes de las Juntas Electorales.',
+      'Jueces y Juezas de Instrucción (y personas que actúen por delegación).',
+      'Representantes de la Administración.'
+    ],
+    rules: [
+      'Cualquier otra persona necesita autorización expresa de la Presidencia para permanecer en el local.',
+      'La entrada debe estar siempre libre y accesible; no permitir grupos que entorpezcan el paso ni coacciones en las inmediaciones.',
+      'Nadie puede entrar con armas o instrumentos que puedan usarse como tales (salvo fuerzas de seguridad requeridas por Presidencia).',
+      'Prohibida toda propaganda electoral dentro del local y en sus inmediaciones (Art. 93 LOREG).',
+      'Medios de comunicación acreditados: pueden hacer tomas generales (sin enfocar de forma no accesoria a votantes particulares, salvo cargos públicos). Entrevistas SIEMPRE FUERA del colegio electoral.'
+    ],
+    rolesComparison: [
+      { aspect: 'Dónde actúan', interventor: 'Solo en la Mesa concreta donde están acreditados (máx. 2 por candidatura).', apoderado: 'Libre acceso a todos los locales y Mesas electorales.' },
+      { aspect: 'Participación en la Mesa', interventor: 'Asisten a la Mesa con voz pero sin voto. Pueden sustituirse entre los 2 de su partido.', apoderado: 'Examinan votación/escrutinio. Si no hay interventor de su partido, actúan como tales (voz sin voto).' },
+      { aspect: 'Voto en esta Mesa', interventor: 'SÍ votan al cierre (20:00) si están censados en la misma provincia (o misma isla).', apoderado: 'NO votan en la Mesa salvo que figuren en el censo de esta Mesa.' },
+      { aspect: 'Acreditación', interventor: 'Credencial comparada con copias de la Mesa entre 08:00 y 08:30.', apoderado: 'Exhiben credencial y Documento de Identidad.' },
+      { aspect: 'Vestimenta y emblemas', interventor: 'Emblema/pegatina discreta SÍ. Uniformes o ropa con símbolos partidistas NO (Acuerdos JEC 2016/2017).', apoderado: 'Igual: identificación discreta SÍ; uniformes o indumentaria partidista NO.' }
+    ]
+  },
+
+  /* ========================================================================
+     6. GUÍA VISUAL DE DOCUMENTOS CONFUSOS Y GLOSARIO LECTURA FÁCIL
+     ======================================================================== */
+  documentsGuide: [
+    {
+      id: 'doc-tarjeta',
+      name: 'Tarjeta Censal (INE)',
+      verdict: 'NO permite votar por sí sola',
+      tone: 'danger',
+      whatIsIt: 'Postal informativa que reciben todos los electores en su domicilio indicando local y Mesa.',
+      action: 'Si la persona NO está en la Lista del Censo de la Mesa, esta tarjeta NO le da derecho a votar. No confundir con la Certificación de Alta.'
+    },
+    {
+      id: 'doc-alta',
+      name: 'Certificación Censal Específica de ALTA (CCE A-1)',
+      verdict: 'SÍ permite votar · Suma en Actas · Va al Sobre 1',
+      tone: 'ok',
+      whatIsIt: 'Documento expedido por la Delegación Provincial de la Oficina del Censo Electoral (vale original o fax recibido vía Ayuntamiento) para alguien omitido indebidamente del censo.',
+      action: 'Deja votar, anótalo en Lista Numerada, quédate el documento para el Sobre nº 1 y súmalo en el epígrafe 2 ("De alta en el censo electoral") del Acta de Escrutinio y Acta de Sesión.'
+    },
+    {
+      id: 'doc-correccion',
+      name: 'Certificación Censal de CORRECCIÓN DE ERRORES',
+      verdict: 'SÍ identifica al votante · NO suma elector · Va al Sobre 1',
+      tone: 'info',
+      whatIsIt: 'Corrige apellido, DNI o dirección errónea de una persona que ya figura en el censo.',
+      action: 'Permite votar identificándola en el censo, se guarda en Sobre nº 1 y se anota en el epígrafe 3 ("De corrección de errores materiales") del Acta de Sesión. NO modifica el Total Electores.'
+    },
+    {
+      id: 'doc-inscripcion',
+      name: 'Certificado de Inscripción en el Censo (Mod. 6.2-1)',
+      verdict: 'SOLO válido dentro del sobre de Voto por Correo',
+      tone: 'warn',
+      whatIsIt: 'Certificado que acompaña a cada voto por correo dentro del sobre grande enviado a la Presidencia.',
+      action: 'NO sirve para votar presencialmente (quien pidió voto por correo no vota en persona). A las 20:00, si falta este certificado dentro de un sobre de correo, el sobre entero se destruye.'
+    },
+    {
+      id: 'doc-certificado-m3',
+      name: 'Certificado de Votación y Asistencia (Modelo M.3)',
+      verdict: 'Para entregar a quien lo solicite',
+      tone: 'info',
+      whatIsIt: 'Impreso con 4 casillas (acudió a votar / no se permitió votar por motivo / formó parte de la Mesa / acudió como suplente sin incorporarse).',
+      action: 'Marca con X la casilla que proceda, tacha lo que no proceda y firma como Presidencia o Vocalía. Obligatorio darlo a suplentes que se marchan.'
+    },
+    {
+      id: 'doc-recibos-m2',
+      name: 'Recibos de Entrega de Sobres (Modelo M.2)',
+      verdict: 'Justificante final de fin de funciones',
+      tone: 'ok',
+      whatIsIt: 'Impreso doble: parte superior para entrega de Sobres 1 y 2 al Juez/a; parte inferior para entrega del Sobre 3 al empleado/a de Correos.',
+      action: 'Tacha con una raya el recibo que no uses en cada ejemplar y asegúrate de que firme el Juez/a o el empleado/a de Correos.'
+    }
+  ],
+
+  glossary: [
+    { term: 'Acta de constitución de la mesa', def: 'Documento único (autocopiativo) que firman por la mañana Presidencia, Vocales e Interventores para formalizar la Mesa. Incluye obligatoriamente los nombres de los suplentes que no entraron.' },
+    { term: 'Acta de escrutinio', def: 'Documento (uno para Congreso y otro para Senado) donde se escriben los resultados de la Mesa. El original se cuelga en la entrada del colegio y la 1ª copia se da al Representante de la Administración.' },
+    { term: 'Acta de sesión', def: 'Documento (uno para Congreso y otro para Senado) que recoge los resultados de votos, las reclamaciones y resoluciones, los votos particulares y todos los incidentes del día.' },
+    { term: 'Acreditación / Credencial', def: 'Documento oficial del partido o Junta Electoral que identifica a un interventor/a o apoderado/a y la formación política a la que representa.' },
+    { term: 'Apéndices del censo', def: 'Hojas adicionales junto a la lista del censo con cambios de última hora: altas, bajas o votantes por correo que no llevan la "C" en la lista principal.' },
+    { term: 'Aplicación MiDNI', def: 'Aplicación oficial de Policía Nacional para llevar el DNI en el móvil. Para votar, el elector debe abrirla delante de la Mesa y mostrar el código QR temporal en directo para leerlo con el móvil verificador de la Mesa.' },
+    { term: 'Apoderados o apoderadas', def: 'Representantes de un partido político con acceso libre a todos los colegios y Mesas para vigilar la votación y el escrutinio. No votan en la Mesa si no están en su censo.' },
+    { term: 'Cabina de votación', def: 'Espacio privado cerca de la Mesa donde cualquier votante puede preparar su sobre con papeletas de todos los partidos.' },
+    { term: 'Certificado de alta en el censo', def: 'Documento oficial de la Oficina del Censo Electoral (original o fax vía Ayuntamiento) que permite votar a alguien no incluido en la lista del censo. Va al Sobre 1 y suma en actas.' },
+    { term: 'Certificado de inscripción en el censo', def: 'Documento que viene dentro del sobre grande de cada voto por correo. No es lo mismo que el certificado de alta y solo sirve para el voto por correo.' },
+    { term: 'Interventores o interventoras', def: 'Representantes de un partido acreditados ante una Mesa concreta (máx. 2 por partido). Participan con voz pero sin voto, firman actas y votan al cierre en esta Mesa si están censados en la misma provincia (o misma isla).' },
+    { term: 'Junta Electoral de Zona (JEZ)', def: 'Autoridad electoral que supervisa el correcto funcionamiento de los colegios de la zona y resuelve incidencias urgentes (falta de miembros, papeletas, material o kits Braille).' },
+    { term: 'Lista del callejero', def: 'Listado de calles y rango alfabético del primer apellido que corresponde a la Mesa. Debe exponerse a la vista del público.' },
+    { term: 'Lista numerada de votantes', def: 'Impreso oficial (M-1a / M-1b) donde se apunta por orden el nombre, apellidos y número de censo de cada persona que vota. Se firma al margen de cada hoja y al final.' },
+    { term: 'Oficina de Justicia en el municipio', def: 'Oficina en pueblos sin Tribunal de Instancia donde trabaja el juez o jueza de paz (antes llamada Juzgado de Paz). Recibe los Sobres 1 y 2.' },
+    { term: 'Orden público', def: 'Conjunto de normas dentro y en los alrededores del colegio electoral para garantizar la libertad de voto. La autoridad exclusiva dentro del local corresponde a la Presidencia.' },
+    { term: 'Plantilla auxiliar', def: 'Documento impreso que facilita el recuento de marcas de candidatos en las papeletas sepia del Senado.' },
+    { term: 'Representante de la Administración', def: 'Persona presente en el colegio desde primera hora que ayuda a la Mesa, facilita el teléfono de la JEZ y recoge la 1ª copia del Acta de Escrutinio para difundir los resultados provisionales.' },
+    { term: 'Sentencia judicial', def: 'Resolución de un juez o jueza que reconoce el derecho de una persona a votar en la Mesa aunque no aparezca en el censo. Va al Sobre 1 y suma en actas.' },
+    { term: 'Suplente', def: 'Persona elegida por sorteo que acude a las 08:00 por si falta algún titular. Si no es necesaria, consta en el Acta de Constitución, recibe justificante M.3 y puede marcharse.' },
+    { term: 'Tarjeta censal', def: 'Tarjeta informativa enviada por correo a cada elector indicando su colegio y Mesa. NO da derecho a votar si no figura en el censo.' },
+    { term: 'Tribunal de Instancia', def: 'Sede judicial donde trabajan los jueces y juezas (antes llamado Juzgado). Allí entrega Presidencia los Sobres 1 y 2 al finalizar la jornada.' },
+    { term: 'Voto accesible (Braille)', def: 'Sistema oficial para personas ciegas o con discapacidad visual grave que solicitaron kit en Braille. Se recoge en la Mesa si figuran en el listado de DNI.' }
+  ]
+};
+
+</script>
+<script>
+/* ==========================================================================
+   29N · Guía de Presidencia de Mesa — Aplicación Interactiva Offline
+   Zero dependencies · Safe storage fallback for iOS Quick Look / iCloud
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  const DATA = window.GUIA_29N;
+  if (!DATA) return;
+
+  /* ------------------------------------------------------------------------
+     1. Almacenamiento seguro (localStorage + fallback automático en memoria)
+     ------------------------------------------------------------------------ */
+  const MemoryFallback = Object.create(null);
+  let storagePersistent = true;
+  try {
+    const testKey = '__guia29n_test__';
+    window.localStorage.setItem(testKey, '1');
+    window.localStorage.removeItem(testKey);
+  } catch (err) {
+    storagePersistent = false;
+  }
+
+  const SafeStore = {
+    isPersistent: storagePersistent,
+    get(key, fallback) {
+      try {
+        const raw = storagePersistent ? window.localStorage.getItem(key) : MemoryFallback[key];
+        if (raw === null || raw === undefined) return fallback;
+        return JSON.parse(raw);
+      } catch (e) {
+        return fallback;
+      }
+    },
+    set(key, value) {
+      const raw = JSON.stringify(value);
+      MemoryFallback[key] = raw;
+      if (storagePersistent) {
+        try {
+          window.localStorage.setItem(key, raw);
+        } catch (e) {
+          /* ignore quota errors */
+        }
+      }
+    },
+    getString(key) {
+      try {
+        return storagePersistent ? window.localStorage.getItem(key) : (MemoryFallback[key] || null);
+      } catch (e) {
+        return null;
+      }
+    },
+    setString(key, value) {
+      MemoryFallback[key] = value;
+      if (storagePersistent) {
+        try { window.localStorage.setItem(key, value); } catch (e) {}
+      }
+    },
+    remove(key) {
+      delete MemoryFallback[key];
+      if (storagePersistent) {
+        try { window.localStorage.removeItem(key); } catch (e) {}
+      }
+    }
+  };
+
+  /* ------------------------------------------------------------------------
+     2. Estado de la aplicación
+     ------------------------------------------------------------------------ */
+  const defaultActas = {
+    congreso: { censo: '', altas: '0', errores: '0', votCensados: '', votInterv: '0', sobres: '', candidaturas: '', blancos: '0', nulos: '0' },
+    senado:   { censo: '', altas: '0', errores: '0', votCensados: '', votInterv: '0', sobres: '', candidaturas: '', blancos: '0', nulos: '0' }
+  };
+
+  const state = {
+    tab: 'jornada',
+    phaseId: detectRecommendedPhase(),
+    toolId: 'puede-votar',
+    sosFilter: 'todas',
+    voteChamber: 'todas',
+    tratoSubtab: 'accesibilidad',
+    docsSubtab: 'documentos',
+    actaChamber: 'congreso',
+    voterPath: ['start'],
+    voterVerdict: null,
+    checks: SafeStore.get('guia29n_checks', {}),
+    settings: Object.assign(
+      { constituency: 'peninsula', mesaId: '', jezPhone: '', repInfo: '' },
+      SafeStore.get('guia29n_settings', {})
+    ),
+    interruption: Object.assign(
+      { runningSince: null, manualMinutes: 0, logs: [] },
+      SafeStore.get('guia29n_interruption', {})
+    ),
+    actas: Object.assign(
+      {
+        congreso: Object.assign({}, defaultActas.congreso),
+        senado: Object.assign({}, defaultActas.senado)
+      },
+      SafeStore.get('guia29n_actas', {})
+    )
+  };
+
+  let timerIntervalId = null;
+
+  /* ------------------------------------------------------------------------
+     3. Utilidades
+     ------------------------------------------------------------------------ */
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function normalizeText(str) {
+    return String(str || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function detectRecommendedPhase() {
+    const now = new Date();
+    const h = now.getHours();
+    if (h < 9) return 'constitucion';
+    if (h < 20) return 'votacion';
+    if (h < 22) return 'escrutinio';
+    return 'sobres';
+  }
+
+  function getConstituency() {
+    return DATA.constituencies[state.settings.constituency] || DATA.constituencies.peninsula;
+  }
+
+  function formatMinutesAsClosingTime(totalMinutes) {
+    const baseMinutes = 20 * 60 + Math.max(0, Math.round(totalMinutes));
+    const h = Math.floor(baseMinutes / 60) % 24;
+    const m = baseMinutes % 60;
+    return String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0');
+  }
+
+  function formatDuration(seconds) {
+    const mins = Math.floor(seconds / 60);
+    const secs = Math.floor(seconds % 60);
+    return String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+  }
+
+  function getTotalInterruptedMinutes() {
+    let mins = Number(state.interruption.manualMinutes) || 0;
+    for (const entry of state.interruption.logs) {
+      mins += Number(entry.minutes) || 0;
+    }
+    if (state.interruption.runningSince) {
+      const elapsedSec = Math.max(0, Math.floor((Date.now() - state.interruption.runningSince) / 1000));
+      mins += Math.ceil(elapsedSec / 60);
+    }
+    return mins;
+  }
+
+  function saveChecks() { SafeStore.set('guia29n_checks', state.checks); }
+  function saveSettings() { SafeStore.set('guia29n_settings', state.settings); }
+  function saveInterruption() { SafeStore.set('guia29n_interruption', state.interruption); }
+  function saveActas() { SafeStore.set('guia29n_actas', state.actas); }
+
+  function updateHeaderStatus() {
+    const el = document.getElementById('live-status-text');
+    if (!el) return;
+    const c = getConstituency();
+    if (state.settings.mesaId && state.settings.mesaId.trim()) {
+      el.textContent = state.settings.mesaId.trim() + ' · Senado máx. ' + c.senateMax;
+    } else {
+      el.textContent = c.shortLabel;
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     4. Render principal y enrutamiento por pestañas
+     ------------------------------------------------------------------------ */
+  const viewRoot = document.getElementById('view-root');
+
+  function setTab(tabName, options) {
+    state.tab = tabName;
+    if (options && options.phaseId) state.phaseId = options.phaseId;
+    if (options && options.toolId) state.toolId = options.toolId;
+    if (options && options.sosFilter) state.sosFilter = options.sosFilter;
+    if (options && options.tratoSubtab) state.tratoSubtab = options.tratoSubtab;
+    if (options && options.docsSubtab) state.docsSubtab = options.docsSubtab;
+
+    document.querySelectorAll('.nav-item').forEach((btn) => {
+      if (btn.dataset.tab === tabName) {
+        btn.setAttribute('aria-current', 'page');
+      } else {
+        btn.removeAttribute('aria-current');
+      }
+    });
+
+    renderCurrentView();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function renderCurrentView() {
+    stopTimerTick();
+    updateHeaderStatus();
+
+    if (state.tab === 'jornada') {
+      viewRoot.innerHTML = renderJornadaView();
+    } else if (state.tab === 'asistentes') {
+      viewRoot.innerHTML = renderAsistentesView();
+      if (state.toolId === 'prorroga' && state.interruption.runningSince) {
+        startTimerTick();
+      }
+    } else if (state.tab === 'sos') {
+      viewRoot.innerHTML = renderSosView();
+    } else if (state.tab === 'trato') {
+      viewRoot.innerHTML = renderTratoView();
+    } else if (state.tab === 'docs') {
+      viewRoot.innerHTML = renderDocsView();
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     5. VISTA 1: JORNADA (4 FASES + CHECKLISTS)
+     ------------------------------------------------------------------------ */
+  function renderJornadaView() {
+    const phase = DATA.phases.find((p) => p.id === state.phaseId) || DATA.phases[0];
+    const c = getConstituency();
+    const totalPaused = getTotalInterruptedMinutes();
+
+    let html = '';
+
+    // Status strip with Mesa shortcuts & live prorrogue warning if active
+    html += '<div class="status-strip">';
+    html += '<div><strong>29N · Cortes Generales 2026</strong><br><span style="color:var(--ink-muted)">' + escapeHtml(c.shortLabel) + '</span></div>';
+    html += '<div class="status-strip-actions">';
+    if (state.settings.jezPhone) {
+      html += '<a class="btn btn-sm btn-secondary" href="tel:' + escapeHtml(state.settings.jezPhone.replace(/\s+/g, '')) + '">Llamar JEZ</a>';
+    }
+    html += '<button type="button" class="btn btn-sm btn-secondary" data-action="go-tool" data-tool="puede-votar">¿Puede votar?</button>';
+    html += '</div></div>';
+
+    if (totalPaused > 0) {
+      html += '<div class="callout callout-warn"><strong>Prórroga activa registrada: +' + totalPaused + ' min</strong><span>Nueva hora estimada de cierre de esta Mesa: <strong>' + formatMinutesAsClosingTime(totalPaused) + '</strong>. <button type="button" class="term-link" data-action="go-tool" data-tool="prorroga">Ver calculadora</button></span></div>';
+    }
+
+    // Phase pills
+    html += '<div class="pill-bar" role="tablist" aria-label="Fases de la jornada">';
+    for (const p of DATA.phases) {
+      const active = p.id === phase.id;
+      html += '<button type="button" class="pill-btn' + (active ? ' active' : '') + '" role="tab" aria-selected="' + active + '" data-phase="' + p.id + '">';
+      html += '<span>' + escapeHtml(p.shortTitle) + '</span>';
+      html += '<span class="pill-time">' + escapeHtml(p.timeRange) + '</span>';
+      html += '</button>';
+    }
+    html += '</div>';
+
+    // Phase header
+    html += '<section class="section-intro">';
+    html += '<div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap"><span class="badge badge-brand">' + escapeHtml(phase.timeRange) + '</span>';
+    html += '<span class="badge badge-congreso">Blanco: Congreso</span><span class="badge badge-senado">Sepia: Senado</span></div>';
+    html += '<h1>' + escapeHtml(phase.title) + '</h1>';
+    html += '<p>' + escapeHtml(phase.summary) + '</p>';
+    html += '</section>';
+
+    if (phase.calloutBanner) {
+      html += '<div class="callout callout-' + phase.calloutBanner.type + '"><strong>' + escapeHtml(phase.calloutBanner.title) + '</strong><span>' + escapeHtml(phase.calloutBanner.text) + '</span></div>';
+    }
+
+    // Interactive checklist card (if phase has checklist)
+    if (phase.checklist && phase.checklist.length) {
+      const doneCount = phase.checklist.filter((item) => Boolean(state.checks[item.id])).length;
+      const pct = Math.round((doneCount / phase.checklist.length) * 100);
+      html += '<section class="card" data-checklist-card="' + escapeHtml(phase.id) + '">';
+      html += '<div class="card-header"><div><h2 class="card-title">' + escapeHtml(phase.checklistTitle) + '</h2>';
+      html += '<p class="card-subtitle">Toca cada elemento al completarlo (se guarda en el dispositivo).</p></div>';
+      html += '<span class="badge ' + (doneCount === phase.checklist.length ? 'badge-ok' : 'badge-info') + '" data-checklist-badge>' + doneCount + ' / ' + phase.checklist.length + '</span></div>';
+      html += '<div class="progress-row"><div class="progress-track"><div class="progress-fill" data-checklist-fill style="width:' + pct + '%"></div></div><span data-checklist-pct>' + pct + '%</span></div>';
+      html += '<div class="checklist">';
+      for (const item of phase.checklist) {
+        const checked = Boolean(state.checks[item.id]);
+        html += '<label class="check-row' + (checked ? ' is-done' : '') + '">';
+        html += '<input type="checkbox" data-check-id="' + escapeHtml(item.id) + '"' + (checked ? ' checked' : '') + '>';
+        html += '<span class="check-text"><span class="check-label">' + escapeHtml(item.label) + '</span>';
+        if (item.note) html += '<span class="check-note">' + escapeHtml(item.note) + '</span>';
+        html += '</span></label>';
+      }
+      html += '</div></section>';
+    }
+
+    // Envelopes 1, 2, 3 visual layout for Phase 4
+    if (phase.envelopes) {
+      html += '<div class="envelope-grid">';
+      for (const env of phase.envelopes) {
+        html += '<section class="envelope-card">';
+        html += '<div class="envelope-flap"><strong>' + escapeHtml(env.number) + '</strong><span class="badge badge-brand">' + escapeHtml(env.dest) + '</span></div>';
+        html += '<div class="envelope-body">';
+        html += '<p style="font-size:0.84rem;color:var(--ink-muted)"><strong>Entrega:</strong> ' + escapeHtml(env.who) + '</p>';
+        html += '<ul>';
+        for (const it of env.items) {
+          html += '<li>' + escapeHtml(it) + '</li>';
+        }
+        html += '</ul></div></section>';
+      }
+      html += '</div>';
+    }
+
+    // Quick tool shortcuts inside relevant phases
+    if (phase.id === 'votacion') {
+      html += '<div class="card" style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;justify-content:space-between">';
+      html += '<div><strong>Herramientas rápidas para esta fase</strong><div class="card-subtitle">Resuelve dudas en segundos sin buscar en el manual.</div></div>';
+      html += '<div style="display:flex;gap:0.45rem;flex-wrap:wrap">';
+      html += '<button type="button" class="btn btn-sm btn-primary" data-action="go-tool" data-tool="puede-votar">¿Puede votar?</button>';
+      html += '<button type="button" class="btn btn-sm btn-secondary" data-action="go-tool" data-tool="prorroga">Prórroga</button>';
+      html += '</div></div>';
+    } else if (phase.id === 'escrutinio') {
+      html += '<div class="card" style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;justify-content:space-between">';
+      html += '<div><strong>Herramientas de escrutinio</strong><div class="card-subtitle">Clasifica papeletas dudosas y valida el cuadre antes de escribir el acta.</div></div>';
+      html += '<div style="display:flex;gap:0.45rem;flex-wrap:wrap">';
+      html += '<button type="button" class="btn btn-sm btn-primary" data-action="go-tool" data-tool="clasificador">Válido / Blanco / Nulo</button>';
+      html += '<button type="button" class="btn btn-sm btn-secondary" data-action="go-tool" data-tool="actas">Cuadre de Actas</button>';
+      html += '</div></div>';
+    }
+
+    // Phase content blocks (Easy-read steps + expandable Official detail)
+    for (const block of phase.blocks) {
+      html += '<article class="card" id="' + escapeHtml(block.id) + '">';
+      html += '<div class="card-header"><h2 class="card-title">' + escapeHtml(block.title) + '</h2>';
+      if (block.badge) {
+        html += '<span class="badge badge-' + escapeHtml(block.badgeType || 'brand') + '">' + escapeHtml(block.badge) + '</span>';
+      }
+      html += '</div>';
+      html += '<ol class="step-list">';
+      block.steps.forEach((step, idx) => {
+        html += '<li class="step-item"><span class="step-num">' + (idx + 1) + '</span><span>' + escapeHtml(step) + '</span></li>';
+      });
+      html += '</ol>';
+      if (block.callout) {
+        html += '<div class="callout callout-' + escapeHtml(block.callout.type) + '" style="margin-top:0.75rem"><strong>' + escapeHtml(block.callout.title) + '</strong><span>' + escapeHtml(block.callout.text) + '</span></div>';
+      }
+      if (block.officialText) {
+        html += '<details class="official-details">';
+        html += '<summary><span>Detalle oficial / Normativa LOREG-JEC</span></summary>';
+        html += '<div class="official-body"><p>' + escapeHtml(block.officialText) + '</p><span class="official-ref">' + escapeHtml(block.officialRef) + '</span></div>';
+        html += '</details>';
+      }
+      html += '</article>';
+    }
+
+    // Rights banner at bottom of Phase 1
+    if (phase.rightsBanner) {
+      html += '<section class="card">';
+      html += '<div class="card-header"><h2 class="card-title">' + escapeHtml(phase.rightsBanner.title) + '</h2><span class="badge badge-ok">Dieta 75 €</span></div>';
+      html += '<ul>';
+      for (const r of phase.rightsBanner.items) {
+        html += '<li>' + escapeHtml(r) + '</li>';
+      }
+      html += '</ul></section>';
+    }
+
+    return html;
+  }
+
+  /* ------------------------------------------------------------------------
+     6. VISTA 2: ASISTENTES INTERACTIVOS (4 HERRAMIENTAS)
+     ------------------------------------------------------------------------ */
+  function renderAsistentesView() {
+    const tools = [
+      { id: 'puede-votar', label: '¿Puede votar?' },
+      { id: 'clasificador', label: 'Válido / Nulo' },
+      { id: 'prorroga', label: 'Prórroga' },
+      { id: 'actas', label: 'Cuadre Actas' }
+    ];
+
+    let html = '<section class="section-intro"><h1>Asistentes interactivos</h1><p>Herramientas de decisión y cálculo rápido para evitar errores en directo.</p></section>';
+    html += '<div class="pill-bar" role="tablist" aria-label="Herramientas interactivas">';
+    for (const t of tools) {
+      const active = state.toolId === t.id;
+      html += '<button type="button" class="pill-btn' + (active ? ' active' : '') + '" role="tab" aria-selected="' + active + '" data-tool-tab="' + t.id + '">' + escapeHtml(t.label) + '</button>';
+    }
+    html += '</div>';
+
+    if (state.toolId === 'puede-votar') html += renderVoterDecisionTool();
+    else if (state.toolId === 'clasificador') html += renderVoteClassifierTool();
+    else if (state.toolId === 'prorroga') html += renderProrrogaTool();
+    else if (state.toolId === 'actas') html += renderActasTool();
+
+    return html;
+  }
+
+  function renderVoterDecisionTool() {
+    let html = '<section class="card">';
+    html += '<div class="card-header"><div><h2 class="card-title">Árbol de decisión: ¿Puede votar esta persona?</h2><p class="card-subtitle">Comprueba documento, censo y excepciones legales en segundos.</p></div>';
+    if (state.voterPath.length > 1 || state.voterVerdict) {
+      html += '<button type="button" class="btn btn-sm btn-secondary" data-action="voter-reset">Reiniciar</button>';
+    }
+    html += '</div>';
+
+    if (state.voterVerdict) {
+      const v = state.voterVerdict;
+      html += '<div class="verdict-box verdict-' + escapeHtml(v.status) + '">';
+      html += '<div class="verdict-title">' + escapeHtml(v.title) + '</div>';
+      html += '<p><strong>' + escapeHtml(v.summary) + '</strong></p>';
+      html += '<ul>';
+      for (const act of v.actions) {
+        html += '<li>' + escapeHtml(act) + '</li>';
+      }
+      html += '</ul>';
+      html += '<span class="official-ref">' + escapeHtml(v.ref) + '</span>';
+      html += '</div>';
+      html += '<div style="display:flex;gap:0.5rem;margin-top:0.8rem">';
+      html += '<button type="button" class="btn btn-secondary" data-action="voter-back">← Volver al paso anterior</button>';
+      html += '<button type="button" class="btn btn-primary" data-action="voter-reset">Nueva consulta</button>';
+      html += '</div>';
+    } else {
+      const nodeId = state.voterPath[state.voterPath.length - 1];
+      const node = DATA.voterDecision[nodeId] || DATA.voterDecision.start;
+      html += '<div style="margin-bottom:0.75rem"><h3 style="font-size:1rem;margin-bottom:0.2rem">' + escapeHtml(node.question) + '</h3>';
+      html += '<p style="font-size:0.84rem;color:var(--ink-muted)">' + escapeHtml(node.hint) + '</p></div>';
+      html += '<div class="choice-grid">';
+      node.options.forEach((opt, idx) => {
+        html += '<button type="button" class="choice-btn" data-voter-node="' + escapeHtml(nodeId) + '" data-voter-opt="' + idx + '">';
+        html += '<strong>' + escapeHtml(opt.label) + '</strong>';
+        if (opt.sub) html += '<span>' + escapeHtml(opt.sub) + '</span>';
+        html += '</button>';
+      });
+      html += '</div>';
+      if (state.voterPath.length > 1) {
+        html += '<div style="margin-top:0.75rem"><button type="button" class="btn btn-sm btn-secondary" data-action="voter-back">← Paso anterior</button></div>';
+      }
+    }
+    html += '</section>';
+
+    // Quick reminder of MiDNI & Tarjeta Censal
+    html += '<div class="callout callout-info"><strong>Recordatorio rápido de documentos</strong><span>Valen DNI, Pasaporte y Carné de conducir <strong>originales aunque caducados</strong>, y la App MiDNI con <strong>QR generado en directo</strong>. Nunca fotocopias ni la Tarjeta Censal por sí sola.</span></div>';
+    return html;
+  }
+
+  function renderVoteClassifierTool() {
+    const c = getConstituency();
+    let html = '';
+
+    html += '<section class="card">';
+    html += '<div class="card-header"><div><h2 class="card-title">Clasificador: ¿Válido, Blanco o Nulo?</h2><p class="card-subtitle">Circunscripción activa: <strong>' + escapeHtml(c.shortLabel) + '</strong></p></div>';
+    html += '<button type="button" class="btn btn-sm btn-secondary" data-action="open-settings">Cambiar</button></div>';
+
+    // Chamber filter
+    html += '<div class="pill-bar" style="margin-bottom:0.65rem">';
+    [
+      { id: 'todas', label: 'Todas las reglas' },
+      { id: 'congreso', label: 'Congreso (Blanco)' },
+      { id: 'senado', label: 'Senado (Sepia · máx. ' + c.senateMax + ')' }
+    ].forEach((f) => {
+      html += '<button type="button" class="pill-btn' + (state.voteChamber === f.id ? ' active' : '') + '" data-vote-chamber="' + f.id + '">' + escapeHtml(f.label) + '</button>';
+    });
+    html += '</div>';
+
+    // Visual SVG example from Plena Inclusión p. 41
+    html += '<div class="ballot-compare" aria-label="Ejemplo visual de papeleta válida frente a nula">';
+    html += '<figure class="ballot-fig">';
+    html += '<svg viewBox="0 0 150 140" width="136" height="126" aria-hidden="true">';
+    html += '<rect x="10" y="6" width="130" height="128" rx="8" fill="#FFFFFF" stroke="#B8C0CC" stroke-width="2"/>';
+    html += '<rect x="10" y="6" width="130" height="24" rx="8" fill="#ECEFF4"/>';
+    html += '<text x="75" y="22" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">PARTIDO A</text>';
+    html += '<text x="24" y="50" font-size="10" fill="#1E293B">1. Ana López</text>';
+    html += '<text x="24" y="68" font-size="10" fill="#1E293B">2. Luis Pérez</text>';
+    html += '<path d="M97 59 L107 69 M107 59 L97 69" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round"/>';
+    html += '<text x="24" y="86" font-size="10" fill="#1E293B">3. Marta Ruiz</text>';
+    html += '<text x="24" y="104" font-size="10" fill="#1E293B">4. Juan Gil</text>';
+    html += '<text x="24" y="122" font-size="10" fill="#1E293B">5. Sara Mora</text>';
+    html += '</svg>';
+    html += '<figcaption><span class="badge badge-ok">✓ SÍ VALE</span><br><span style="font-weight:400;color:var(--ink-muted)">Pequeña cruz o señal al lado de un nombre</span></figcaption>';
+    html += '</figure>';
+
+    html += '<figure class="ballot-fig">';
+    html += '<svg viewBox="0 0 150 140" width="136" height="126" aria-hidden="true">';
+    html += '<rect x="10" y="6" width="130" height="128" rx="8" fill="#FFFFFF" stroke="#B8C0CC" stroke-width="2"/>';
+    html += '<rect x="10" y="6" width="130" height="24" rx="8" fill="#ECEFF4"/>';
+    html += '<text x="75" y="22" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">PARTIDO A</text>';
+    html += '<text x="24" y="50" font-size="10" fill="#1E293B">1. Ana López</text>';
+    html += '<line x1="20" y1="47" x2="96" y2="47" stroke="#1D4ED8" stroke-width="2.5"/>';
+    html += '<text x="24" y="68" font-size="10" fill="#1E293B">2. Luis Pérez</text>';
+    html += '<text x="24" y="86" font-size="10" fill="#1E293B">3. Marta Ruiz</text>';
+    html += '<line x1="20" y1="83" x2="98" y2="83" stroke="#1D4ED8" stroke-width="2.5"/>';
+    html += '<text x="24" y="104" font-size="10" fill="#1E293B">4. Juan Gil</text>';
+    html += '<text x="24" y="122" font-size="10" fill="#1E293B">5. Sara Mora</text>';
+    html += '<path d="M24 36 L124 124 M124 36 L24 124" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round"/>';
+    html += '</svg>';
+    html += '<figcaption><span class="badge badge-danger">✕ ES NULO</span><br><span style="font-weight:400;color:var(--ink-muted)">Tachaduras, aspa gigante o frases/críticas</span></figcaption>';
+    html += '</figure>';
+    html += '</div>';
+    html += '</section>';
+
+    // Filtered case cards
+    const cases = DATA.voteCases.filter((vc) => state.voteChamber === 'todas' || vc.chamber === 'ambas' || vc.chamber === state.voteChamber);
+    html += '<section class="card"><div class="ballot-case-list">';
+    for (const vc of cases) {
+      let badgeCls = 'badge-ok';
+      let verdictText = 'VÁLIDO';
+      if (vc.verdict === 'blanco') { badgeCls = 'badge-info'; verdictText = 'EN BLANCO'; }
+      if (vc.verdict === 'nulo') { badgeCls = 'badge-danger'; verdictText = 'NULO · NO DESTRUIR'; }
+
+      let title = vc.title;
+      let explanation = vc.explanation;
+      if (vc.dynamicSenateLimit) {
+        title = 'Senado: más de ' + c.senateMax + (c.senateMax === 1 ? ' candidato marcado' : ' candidatos marcados');
+        explanation = 'En tu circunscripción (' + c.label + ') el máximo permitido es ' + c.senateMax + '. Si marcan más, la papeleta es NULA: firmarla entre los 3 y guardarla en Sobre nº 1.';
+      } else if (vc.dynamicSenateValid) {
+        title = 'Senado: hasta ' + c.senateMax + (c.senateMax === 1 ? ' candidato marcado' : ' candidatos marcados') + ' (mismo o distintos partidos)';
+        explanation = 'En ' + c.label + ' pueden marcar 1' + (c.senateMax > 1 ? ' hasta ' + c.senateMax : '') + ' candidato(s), del mismo partido o mezclando partidos.';
+      }
+
+      const chamberTag = vc.chamber === 'congreso'
+        ? '<span class="badge badge-congreso">Congreso</span>'
+        : vc.chamber === 'senado'
+          ? '<span class="badge badge-senado">Senado</span>'
+          : '<span class="badge badge-brand">Ambas</span>';
+
+      html += '<div class="ballot-case">';
+      html += '<div class="ballot-case-top">' + chamberTag + '<span class="badge ' + badgeCls + '">' + verdictText + '</span></div>';
+      html += '<strong>' + escapeHtml(title) + '</strong>';
+      html += '<p style="font-size:0.86rem">' + escapeHtml(explanation) + '</p>';
+      html += '<span class="official-ref">' + escapeHtml(vc.ref) + '</span>';
+      html += '</div>';
+    }
+    html += '</div></section>';
+
+    return html;
+  }
+
+  function renderProrrogaTool() {
+    const running = Boolean(state.interruption.runningSince);
+    const liveSec = running ? Math.max(0, Math.floor((Date.now() - state.interruption.runningSince) / 1000)) : 0;
+    const totalMins = getTotalInterruptedMinutes();
+    const closingTime = formatMinutesAsClosingTime(totalMins);
+
+    let html = '<section class="card">';
+    html += '<div class="card-header"><div><h2 class="card-title">Calculadora de Prórroga por Interrupción</h2>';
+    html += '<p class="card-subtitle">Si faltan papeletas u ocurre una parada, la votación se prorroga exactamente el tiempo interrumpido (máx. 1 hora).</p></div></div>';
+
+    html += '<div class="metric-grid" style="margin-bottom:0.85rem">';
+    html += '<div class="metric-card"><span class="metric-label">Tiempo interrumpido</span><span class="metric-value" id="prorroga-total-mins">' + totalMins + ' min</span></div>';
+    html += '<div class="metric-card"><span class="metric-label">Nueva hora de cierre</span><span class="metric-value" id="prorroga-closing-time">' + closingTime + '</span></div>';
+    html += '</div>';
+
+    if (totalMins > 60) {
+      html += '<div class="callout callout-danger" style="margin-bottom:0.85rem"><strong>⚠️ SUPERADA 1 HORA DE INTERRUPCIÓN</strong><span>La ley permite SUSPENDER la votación tras recabar el parecer de la Mesa y consultar a la JEZ. Si se suspende: escrito razonado, destruir papeletas de las urnas y remitir copia a la Junta Electoral Provincial.</span></div>';
+    } else if (totalMins >= 45) {
+      html += '<div class="callout callout-warn" style="margin-bottom:0.85rem"><strong>Aviso: cerca del límite de 1 hora</strong><span>Reclama de nuevo a la Junta Electoral de Zona; si supera 60 min podrá valorarse la suspensión.</span></div>';
+    }
+
+    // Live stopwatch
+    html += '<div style="padding:0.85rem;border-radius:var(--radius-md);background:var(--bg);border:1px solid var(--border);display:flex;flex-direction:column;gap:0.65rem;margin-bottom:0.85rem">';
+    html += '<div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap">';
+    html += '<div><strong>Cronómetro de parada en directo</strong><div class="card-subtitle">' + (running ? 'Votación interrumpida ahora mismo…' : 'Pulsa al detener la votación por falta de papeletas.') + '</div></div>';
+    html += '<span class="timer-readout" id="prorroga-live-clock">' + formatDuration(liveSec) + '</span>';
+    html += '</div>';
+    html += '<div style="display:flex;gap:0.5rem;flex-wrap:wrap">';
+    if (!running) {
+      html += '<button type="button" class="btn btn-danger" data-action="timer-start">⏸ Iniciar interrupción</button>';
+    } else {
+      html += '<button type="button" class="btn btn-primary" data-action="timer-stop">▶ Reanudar votación y sumar tiempo</button>';
+    }
+    html += '</div></div>';
+
+    // Manual entry
+    html += '<div class="form-grid-2" style="margin-bottom:0.8rem">';
+    html += '<label class="field"><span>Añadir minutos manualmente</span><input type="number" min="0" max="180" inputmode="numeric" id="input-manual-mins" value="' + escapeHtml(state.interruption.manualMinutes) + '"><small>Por ejemplo: 30 min → cierre a las 20:30</small></label>';
+    html += '<div style="display:flex;align-items:flex-end"><button type="button" class="btn btn-secondary" style="width:100%" data-action="timer-reset">Poner a cero</button></div>';
+    html += '</div>';
+
+    if (state.interruption.logs.length) {
+      html += '<div style="border-top:1px solid var(--border);padding-top:0.7rem"><strong style="font-size:0.86rem">Registro de interrupciones (para el Acta de Sesión)</strong><ul style="margin-top:0.4rem;font-size:0.84rem">';
+      for (const lg of state.interruption.logs) {
+        html += '<li>De <strong>' + escapeHtml(lg.from) + '</strong> a <strong>' + escapeHtml(lg.to) + '</strong> (' + escapeHtml(lg.minutes) + ' min)</li>';
+      }
+      html += '</ul></div>';
+    }
+
+    html += '<details class="official-details"><summary><span>Detalle oficial / Ejemplo práctico</span></summary><div class="official-body">';
+    html += '<p>La prórroga afecta únicamente a la Mesa que tuvo que interrumpir la votación. El resto de Mesas del colegio electoral cierran a las 20:00 si no pararon.</p>';
+    html += '<span class="official-ref">Manual Oficial, págs. 10 y 23-24 · Lectura Fácil, pág. 35</span>';
+    html += '</div></details></section>';
+
+    return html;
+  }
+
+  function renderActasTool() {
+    const ch = state.actaChamber;
+    const d = state.actas[ch];
+    const c = getConstituency();
+
+    const nCenso = parseInt(d.censo, 10) || 0;
+    const nAltas = parseInt(d.altas, 10) || 0;
+    const nErrores = parseInt(d.errores, 10) || 0;
+    const totalElectores = nCenso + nAltas;
+
+    const nVotCens = parseInt(d.votCensados, 10) || 0;
+    const nVotInt = parseInt(d.votInterv, 10) || 0;
+    const totalVotantes = nVotCens + nVotInt;
+
+    const nSobres = parseInt(d.sobres, 10) || 0;
+    const nCand = parseInt(d.candidaturas, 10) || 0;
+    const nBlancos = parseInt(d.blancos, 10) || 0;
+    const nNulos = parseInt(d.nulos, 10) || 0;
+    const sumaEscrutinio = nCand + nBlancos + nNulos;
+
+    const hasNumbers = d.censo !== '' || d.votCensados !== '' || d.sobres !== '' || d.candidaturas !== '';
+    const checkSobres = totalVotantes === nSobres;
+    const checkSuma = totalVotantes === sumaEscrutinio;
+    const checkTecho = nCenso === 0 || nVotCens <= totalElectores;
+
+    let html = '<section class="card">';
+    html += '<div class="card-header"><div><h2 class="card-title">Validador de Cuadre de Actas</h2><p class="card-subtitle">Comprueba que todos los números cuadran antes de pasarlos al Acta de Escrutinio y de Sesión.</p></div></div>';
+
+    html += '<div class="pill-bar" style="margin-bottom:0.75rem">';
+    html += '<button type="button" class="pill-btn' + (ch === 'congreso' ? ' active' : '') + '" data-acta-chamber="congreso">1º Congreso (Blanco)</button>';
+    html += '<button type="button" class="pill-btn' + (ch === 'senado' ? ' active' : '') + '" data-acta-chamber="senado">2º Senado (Sepia)</button>';
+    html += '</div>';
+
+    html += '<div class="form-grid-2">';
+    html += '<label class="field"><span>1. Electores según censo</span><input type="number" min="0" inputmode="numeric" data-acta-field="censo" value="' + escapeHtml(d.censo) + '" placeholder="Ej.: 650"></label>';
+    html += '<label class="field"><span>2. Certif. de ALTA + sentencias</span><input type="number" min="0" inputmode="numeric" data-acta-field="altas" value="' + escapeHtml(d.altas) + '"><small>Suman al Total Electores</small></label>';
+    html += '<label class="field"><span>3. Corrección de errores</span><input type="number" min="0" inputmode="numeric" data-acta-field="errores" value="' + escapeHtml(d.errores) + '"><small>NO suman al Total Electores (solo Acta Sesión)</small></label>';
+    html += '<label class="field"><span>A) Censados que han votado</span><input type="number" min="0" inputmode="numeric" data-acta-field="votCensados" value="' + escapeHtml(d.votCensados) + '" placeholder="Lista numerada"></label>';
+    html += '<label class="field"><span>B) Interventores no censados</span><input type="number" min="0" inputmode="numeric" data-acta-field="votInterv" value="' + escapeHtml(d.votInterv) + '"><small>Acreditados aquí de otra Mesa</small></label>';
+    html += '<label class="field"><span>Sobres abiertos en la urna</span><input type="number" min="0" inputmode="numeric" data-acta-field="sobres" value="' + escapeHtml(d.sobres) + '" placeholder="Recuento de sobres"></label>';
+    html += '<label class="field"><span>' + (ch === 'congreso' ? 'Suma votos a candidaturas' : 'Papeletas válidas con ≥1 marca') + '</span><input type="number" min="0" inputmode="numeric" data-acta-field="candidaturas" value="' + escapeHtml(d.candidaturas) + '" placeholder="' + (ch === 'congreso' ? 'Total votos válidos partidos' : 'Nº papeletas válidas (no marcas)') + '"></label>';
+    html += '<label class="field"><span>Votos en blanco</span><input type="number" min="0" inputmode="numeric" data-acta-field="blancos" value="' + escapeHtml(d.blancos) + '"></label>';
+    html += '<label class="field"><span>Votos nulos</span><input type="number" min="0" inputmode="numeric" data-acta-field="nulos" value="' + escapeHtml(d.nulos) + '"><small>Apartar, firmar y meter en Sobre 1</small></label>';
+    html += '</div>';
+
+    // Computed summary
+    html += '<div class="metric-grid" style="margin-top:0.85rem">';
+    html += '<div class="metric-card"><span class="metric-label">Total Electores (1+2)</span><span class="metric-value" id="acta-total-electores">' + totalElectores + '</span></div>';
+    html += '<div class="metric-card"><span class="metric-label">Total Votantes (A+B)</span><span class="metric-value" id="acta-total-votantes">' + totalVotantes + '</span></div>';
+    html += '</div>';
+
+    // Live validation box
+    html += '<div id="acta-validation-box" style="margin-top:0.8rem;display:flex;flex-direction:column;gap:0.45rem">';
+    html += renderActaValidationHtml(hasNumbers, checkSobres, checkSuma, checkTecho, totalVotantes, nSobres, sumaEscrutinio, totalElectores, nVotCens, nNulos, nErrores, ch, c.senateMax);
+    html += '</div>';
+
+    html += '<div style="margin-top:0.8rem;display:flex;justify-content:flex-end"><button type="button" class="btn btn-sm btn-secondary" data-action="acta-clear">Limpiar campos de ' + (ch === 'congreso' ? 'Congreso' : 'Senado') + '</button></div>';
+    html += '</section>';
+    return html;
+  }
+
+  function renderActaValidationHtml(hasNumbers, checkSobres, checkSuma, checkTecho, totalVotantes, nSobres, sumaEscrutinio, totalElectores, nVotCens, nNulos, nErrores, ch, senateMax) {
+    if (!hasNumbers) {
+      return '<div class="callout callout-info"><strong>Introduce los datos del recuento</strong><span>Verificaremos al instante que Lista Numerada (A+B), Sobres abiertos y Escrutinio cuadran exactamente.</span></div>';
+    }
+    let out = '';
+    if (checkSobres && checkSuma && checkTecho) {
+      out += '<div class="callout callout-ok"><strong>✅ TODO CUADRA PERFECTAMENTE</strong><span>Total Votantes (' + totalVotantes + ') = Sobres abiertos (' + nSobres + ') = Válidos + Blancos + Nulos (' + sumaEscrutinio + '). Listo para escribir en el Acta de Escrutinio y Acta de Sesión.</span></div>';
+    } else {
+      if (!checkSobres) {
+        const diff = nSobres - totalVotantes;
+        out += '<div class="callout callout-danger"><strong>⚠️ Descuadre entre Lista Numerada y Sobres</strong><span>Total Votantes (A+B) = <strong>' + totalVotantes + '</strong>, pero hay <strong>' + nSobres + '</strong> sobres (diferencia: ' + (diff > 0 ? '+' : '') + diff + '). Revisa la suma de la Lista Numerada y vuelve a contar los sobres abiertos.</span></div>';
+      }
+      if (!checkSuma) {
+        const diff2 = sumaEscrutinio - totalVotantes;
+        out += '<div class="callout callout-warn"><strong>⚠️ Descuadre en la suma del escrutinio</strong><span>Válidos + Blancos + Nulos = <strong>' + sumaEscrutinio + '</strong> frente a <strong>' + totalVotantes + '</strong> votantes (diferencia: ' + (diff2 > 0 ? '+' : '') + diff2 + ').</span></div>';
+      }
+      if (!checkTecho) {
+        out += '<div class="callout callout-danger"><strong>⚠️ Votantes censados supera al censo</strong><span>A) Censados votantes (' + nVotCens + ') no puede superar a Total Electores 1+2 (' + totalElectores + '). Comprueba si falta sumar certificaciones de alta o si algún interventor no censado se metió en A).</span></div>';
+      }
+    }
+    if (nNulos > 0) {
+      out += '<div class="callout callout-brand"><strong>Recuerda: ' + nNulos + (nNulos === 1 ? ' papeleta nula' : ' papeletas nulas') + '</strong><span>NO las destruyas: firmad las ' + nNulos + ' papeletas entre los 3 miembros de la Mesa, unidlas al Acta de Sesión y metedlas en el Sobre nº 1.</span></div>';
+    }
+    if (ch === 'senado') {
+      out += '<div class="callout callout-info"><strong>Nota para el Senado</strong><span>Cada papeleta válida puede tener entre 1 y ' + senateMax + ' marcas de candidatos; por eso la suma total de votos de todos los candidatos puede ser mayor que el número de papeletas válidas (hasta ×' + senateMax + ').</span></div>';
+    }
+    if (nErrores > 0) {
+      out += '<div class="callout callout-info"><strong>Correcciones de errores (' + nErrores + ')</strong><span>Anotadas en el epígrafe 3 del Acta de Sesión; correctamente excluidas del Total Electores (' + totalElectores + ').</span></div>';
+    }
+    return out;
+  }
+
+  /* ------------------------------------------------------------------------
+     7. VISTA 3: S.O.S. INCIDENCIAS
+     ------------------------------------------------------------------------ */
+  function renderSosView() {
+    let html = '<section class="section-intro">';
+    html += '<div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap"><h1>S.O.S. Incidencias</h1>';
+    if (state.settings.jezPhone) {
+      html += '<a class="btn btn-sm btn-danger" href="tel:' + escapeHtml(state.settings.jezPhone.replace(/\s+/g, '')) + '">📞 Llamar JEZ</a>';
+    } else {
+      html += '<button type="button" class="btn btn-sm btn-secondary" data-action="open-settings">Guardar tel. JEZ</button>';
+    }
+    html += '</div><p>Qué hacer de inmediato ante cualquier problema durante la jornada (Parte II del Manual).</p></section>';
+
+    html += '<div class="pill-bar">';
+    [
+      { id: 'todas', label: 'Todas (' + DATA.incidents.length + ')' },
+      { id: 'antes', label: 'Antes de 09:00' },
+      { id: 'durante', label: 'Durante votación' },
+      { id: 'escrutinio', label: 'Escrutinio' }
+    ].forEach((f) => {
+      html += '<button type="button" class="pill-btn' + (state.sosFilter === f.id ? ' active' : '') + '" data-sos-filter="' + f.id + '">' + escapeHtml(f.label) + '</button>';
+    });
+    html += '</div>';
+
+    const list = DATA.incidents.filter((inc) => state.sosFilter === 'todas' || inc.stage === state.sosFilter);
+    for (const inc of list) {
+      const urgBadge = inc.urgency === 'critica'
+        ? '<span class="badge badge-danger">Urgencia máxima</span>'
+        : inc.urgency === 'alta'
+          ? '<span class="badge badge-warn">Alta</span>'
+          : '<span class="badge badge-info">Procedimiento</span>';
+
+      html += '<article class="card" id="' + escapeHtml(inc.id) + '">';
+      html += '<div class="card-header"><div><span class="badge badge-brand" style="margin-bottom:0.35rem">' + escapeHtml(inc.stageLabel) + '</span><h2 class="card-title">' + escapeHtml(inc.title) + '</h2></div>' + urgBadge + '</div>';
+      html += '<div class="callout callout-' + (inc.urgency === 'critica' ? 'danger' : 'warn') + '" style="margin-bottom:0.75rem"><strong>Acción inmediata</strong><span>' + escapeHtml(inc.quickAction) + '</span></div>';
+      html += '<details class="official-details"><summary><span>Ver protocolo completo paso a paso</span></summary><div class="official-body">';
+      html += '<ol class="step-list">';
+      inc.steps.forEach((st, idx) => {
+        html += '<li class="step-item"><span class="step-num">' + (idx + 1) + '</span><span>' + escapeHtml(st) + '</span></li>';
+      });
+      html += '</ol><span class="official-ref">' + escapeHtml(inc.officialRef) + '</span></div></details>';
+      html += '</article>';
+    }
+
+    return html;
+  }
+
+  /* ------------------------------------------------------------------------
+     8. VISTA 4: TRATO (ACCESIBILIDAD) Y ORDEN PÚBLICO
+     ------------------------------------------------------------------------ */
+  function renderTratoView() {
+    let html = '<section class="section-intro"><h1>Accesibilidad, Trato y Orden Público</h1><p>Protocolo de atención a personas con discapacidad, voto Braille, facultades de Presidencia y figuras en la Mesa.</p></section>';
+
+    html += '<div class="pill-bar">';
+    [
+      { id: 'accesibilidad', label: 'Accesibilidad y Braille' },
+      { id: 'orden', label: 'Orden Público y Prensa' },
+      { id: 'figuras', label: 'Interventores vs Apoderados' }
+    ].forEach((s) => {
+      html += '<button type="button" class="pill-btn' + (state.tratoSubtab === s.id ? ' active' : '') + '" data-trato-sub="' + s.id + '">' + escapeHtml(s.label) + '</button>';
+    });
+    html += '</div>';
+
+    if (state.tratoSubtab === 'accesibilidad') {
+      html += '<div class="callout callout-danger"><strong>Regla legal clave (Instrucción JEC 7/2019)</strong><span>Si alguien cree que una persona con discapacidad no vota de forma consciente y libre: <strong>NUNCA impidas que vote</strong>. Hazlo constar en el Acta de Sesión indicando <strong>ÚNICAMENTE su número de DNI</strong> (nunca su nombre).</span></div>';
+
+      html += '<section class="card"><div class="card-header"><h2 class="card-title">Reglas generales para todos los casos</h2></div><ul>';
+      for (const r of DATA.accessibility.generalRules) {
+        html += '<li>' + escapeHtml(r) + '</li>';
+      }
+      html += '</ul></section>';
+
+      html += '<section class="card"><div class="card-header"><h2 class="card-title">Consejos según tipo de discapacidad</h2></div>';
+      for (const prof of DATA.accessibility.profiles) {
+        html += '<details class="official-details" style="margin-top:0.5rem"><summary><span>' + escapeHtml(prof.title) + '</span></summary><div class="official-body"><ul>';
+        for (const t of prof.tips) {
+          html += '<li>' + escapeHtml(t) + '</li>';
+        }
+        html += '</ul></div></details>';
+      }
+      html += '</section>';
+    } else if (state.tratoSubtab === 'orden') {
+      html += '<div class="callout callout-brand"><strong>Autoridad exclusiva de la Presidencia</strong><span>Dentro del local electoral (y alrededores) corresponde a la Presidencia mantener el orden público y puede requerir en cualquier momento la intervención de las Fuerzas y Cuerpos de Seguridad.</span></div>';
+
+      html += '<section class="card"><div class="card-header"><h2 class="card-title">Quién tiene derecho a entrar (9 colectivos)</h2><span class="badge badge-info">Resto: autorización</span></div><ol class="step-list">';
+      DATA.publicOrder.allowedEntries.forEach((p, idx) => {
+        html += '<li class="step-item"><span class="step-num">' + (idx + 1) + '</span><span>' + escapeHtml(p) + '</span></li>';
+      });
+      html += '</ol></section>';
+
+      html += '<section class="card"><div class="card-header"><h2 class="card-title">Normas de orden público y medios de comunicación</h2></div><ul>';
+      for (const rule of DATA.publicOrder.rules) {
+        html += '<li>' + escapeHtml(rule) + '</li>';
+      }
+      html += '</ul><p style="margin-top:0.65rem;font-size:0.84rem;color:var(--ink-muted)"><strong>Anotación obligatoria:</strong> todo incidente que afecte al orden se anotará en el Acta de Sesión indicando el nombre y apellidos de quienes lo provocaron.</p></section>';
+    } else {
+      html += '<section class="card"><div class="card-header"><h2 class="card-title">Interventores vs. Apoderados</h2><span class="badge badge-brand">Acuerdos JEC</span></div>';
+      html += '<div style="overflow-x:auto"><table class="compare-table"><thead><tr><th>Aspecto</th><th>Interventor/a</th><th>Apoderado/a</th></tr></thead><tbody>';
+      for (const row of DATA.publicOrder.rolesComparison) {
+        html += '<tr><td><strong>' + escapeHtml(row.aspect) + '</strong></td><td>' + escapeHtml(row.interventor) + '</td><td>' + escapeHtml(row.apoderado) + '</td></tr>';
+      }
+      html += '</tbody></table></div></section>';
+    }
+
+    return html;
+  }
+
+  /* ------------------------------------------------------------------------
+     9. VISTA 5: DOCUMENTOS CONFUSOS Y GLOSARIO
+     ------------------------------------------------------------------------ */
+  function renderDocsView() {
+    let html = '<section class="section-intro"><h1>Documentos e Impresos · Glosario</h1><p>Distingue al instante documentos similares (Parte III) y consulta palabras clave en Lectura Fácil.</p></section>';
+
+    html += '<div class="pill-bar">';
+    html += '<button type="button" class="pill-btn' + (state.docsSubtab === 'documentos' ? ' active' : '') + '" data-docs-sub="documentos">Guía de Documentos (' + DATA.documentsGuide.length + ')</button>';
+    html += '<button type="button" class="pill-btn' + (state.docsSubtab === 'glosario' ? ' active' : '') + '" data-docs-sub="glosario">Glosario Lectura Fácil (' + DATA.glossary.length + ')</button>';
+    html += '</div>';
+
+    if (state.docsSubtab === 'documentos') {
+      html += '<div class="doc-grid">';
+      for (const doc of DATA.documentsGuide) {
+        html += '<article class="doc-card doc-' + escapeHtml(doc.tone) + '">';
+        html += '<div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap"><h2 class="card-title">' + escapeHtml(doc.name) + '</h2><span class="badge badge-' + escapeHtml(doc.tone) + '">' + escapeHtml(doc.verdict) + '</span></div>';
+        html += '<p style="font-size:0.88rem"><strong>Qué es:</strong> ' + escapeHtml(doc.whatIsIt) + '</p>';
+        html += '<p style="font-size:0.88rem"><strong>Qué hacer:</strong> ' + escapeHtml(doc.action) + '</p>';
+        html += '</article>';
+      }
+      html += '</div>';
+    } else {
+      html += '<section class="card"><div class="ballot-case-list">';
+      for (const g of DATA.glossary) {
+        html += '<div class="ballot-case"><strong>' + escapeHtml(g.term) + '</strong><p style="font-size:0.88rem;color:var(--ink-muted)">' + escapeHtml(g.def) + '</p></div>';
+      }
+      html += '</div></section>';
+    }
+
+    return html;
+  }
+
+  /* ------------------------------------------------------------------------
+     10. BÚSQUEDA GLOBAL (sobre fases, incidencias, accesibilidad, docs y glosario)
+     ------------------------------------------------------------------------ */
+  function buildSearchIndex() {
+    const items = [];
+    for (const p of DATA.phases) {
+      for (const b of p.blocks) {
+        items.push({
+          category: 'Jornada · ' + p.shortTitle,
+          title: b.title,
+          text: b.steps.join(' ') + ' ' + (b.officialText || ''),
+          snippet: b.steps[0],
+          go: { tab: 'jornada', phaseId: p.id }
+        });
+      }
+    }
+    for (const inc of DATA.incidents) {
+      items.push({
+        category: 'S.O.S. · ' + inc.stageLabel,
+        title: inc.title,
+        text: inc.quickAction + ' ' + inc.steps.join(' '),
+        snippet: inc.quickAction,
+        go: { tab: 'sos', sosFilter: inc.stage }
+      });
+    }
+    for (const prof of DATA.accessibility.profiles) {
+      items.push({
+        category: 'Accesibilidad',
+        title: prof.title,
+        text: prof.tips.join(' '),
+        snippet: prof.tips[0],
+        go: { tab: 'trato', tratoSubtab: 'accesibilidad' }
+      });
+    }
+    for (const doc of DATA.documentsGuide) {
+      items.push({
+        category: 'Documento oficial',
+        title: doc.name,
+        text: doc.verdict + ' ' + doc.whatIsIt + ' ' + doc.action,
+        snippet: doc.verdict + ' — ' + doc.whatIsIt,
+        go: { tab: 'docs', docsSubtab: 'documentos' }
+      });
+    }
+    for (const g of DATA.glossary) {
+      items.push({
+        category: 'Glosario',
+        title: g.term,
+        text: g.def,
+        snippet: g.def,
+        glossaryTerm: g
+      });
+    }
+    return items;
+  }
+
+  const SEARCH_INDEX = buildSearchIndex();
+
+  function renderSearchResults(query) {
+    const container = document.getElementById('search-results');
+    const q = normalizeText(query).trim();
+    if (!q) {
+      container.innerHTML = '<p style="font-size:0.86rem;color:var(--ink-muted)">Escribe una palabra clave o elige uno de los accesos rápidos de arriba.</p>';
+      return;
+    }
+    const tokens = q.split(/\s+/).filter(Boolean);
+    const hits = SEARCH_INDEX.filter((item) => {
+      const hay = normalizeText(item.title + ' ' + item.category + ' ' + item.text);
+      return tokens.every((t) => hay.includes(t));
+    }).slice(0, 15);
+
+    if (!hits.length) {
+      container.innerHTML = '<div class="callout callout-warn"><strong>Sin resultados para "' + escapeHtml(query) + '"</strong><span>Prueba con términos más cortos: correo, urna, censo, nulo, sobre, braille, interventor.</span></div>';
+      return;
+    }
+
+    container.innerHTML = hits.map((hit, idx) =>
+      '<button type="button" class="search-hit" data-search-idx="' + idx + '">' +
+        '<span class="search-hit-meta">' + escapeHtml(hit.category) + '</span>' +
+        '<span class="search-hit-title">' + escapeHtml(hit.title) + '</span>' +
+        '<span class="search-hit-snippet">' + escapeHtml(hit.snippet.slice(0, 130)) + (hit.snippet.length > 130 ? '…' : '') + '</span>' +
+      '</button>'
+    ).join('');
+
+    container._hits = hits;
+  }
+
+  /* ------------------------------------------------------------------------
+     11. Cronómetro de interrupción (actualización suave cada segundo)
+     ------------------------------------------------------------------------ */
+  function startTimerTick() {
+    stopTimerTick();
+    timerIntervalId = window.setInterval(() => {
+      if (!state.interruption.runningSince) {
+        stopTimerTick();
+        return;
+      }
+      const clockEl = document.getElementById('prorroga-live-clock');
+      const minsEl = document.getElementById('prorroga-total-mins');
+      const closeEl = document.getElementById('prorroga-closing-time');
+      const elapsedSec = Math.max(0, Math.floor((Date.now() - state.interruption.runningSince) / 1000));
+      const totalMins = getTotalInterruptedMinutes();
+      if (clockEl) clockEl.textContent = formatDuration(elapsedSec);
+      if (minsEl) minsEl.textContent = totalMins + ' min';
+      if (closeEl) closeEl.textContent = formatMinutesAsClosingTime(totalMins);
+    }, 1000);
+  }
+
+  function stopTimerTick() {
+    if (timerIntervalId !== null) {
+      window.clearInterval(timerIntervalId);
+      timerIntervalId = null;
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     12. Modales nativos <dialog> + Fallback Safari closedby="any"
+     ------------------------------------------------------------------------ */
+  const dialogSearch = document.getElementById('dialog-search');
+  const dialogSettings = document.getElementById('dialog-settings');
+  const dialogGlossary = document.getElementById('dialog-glossary');
+  const searchInput = document.getElementById('global-search-input');
+
+  // Reset returnValue on close per modern-web-guidance
+  [dialogSearch, dialogSettings, dialogGlossary].forEach((dlg) => {
+    if (!dlg) return;
+    dlg.addEventListener('close', () => { dlg.returnValue = ''; });
+  });
+
+  // Safari fallback for closedby="any" using pointer position (not event.target)
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const isOutside = (e, dialog) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    for (const dialog of document.querySelectorAll('dialog[closedby="any"]')) {
+      let pressedOutside = false;
+      dialog.addEventListener('pointerdown', (e) => { pressedOutside = isOutside(e, dialog); });
+      dialog.addEventListener('pointerup', (e) => {
+        if (pressedOutside && isOutside(e, dialog)) dialog.close();
+      });
+    }
+  }
+
+  function openSearchDialog() {
+    searchInput.value = '';
+    renderSearchResults('');
+    dialogSearch.showModal();
+  }
+
+  function openGlossaryDialog(termObj) {
+    document.getElementById('dialog-glossary-title').textContent = termObj.term;
+    document.getElementById('dialog-glossary-body').innerHTML = '<p>' + escapeHtml(termObj.def) + '</p><span class="official-ref">Glosario oficial de Lectura Fácil (Plena Inclusión · 29N 2026)</span>';
+    dialogGlossary.showModal();
+  }
+
+  /* ------------------------------------------------------------------------
+     13. Ajustes y Tema de color (3 estados: Sistema / Claro / Oscuro)
+     ------------------------------------------------------------------------ */
+  function getStoredColorScheme() {
+    const val = SafeStore.getString('guia29n_color_scheme');
+    return (val === 'light' || val === 'dark') ? val : 'system';
+  }
+
+  function applyColorScheme(choice) {
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    if (choice === 'light' || choice === 'dark') {
+      SafeStore.setString('guia29n_color_scheme', choice);
+      if (meta) meta.content = choice;
+    } else {
+      SafeStore.remove('guia29n_color_scheme');
+      if (meta) meta.content = 'light dark';
+    }
+    syncSettingsDialogUI();
+  }
+
+  function applyTextSize(size) {
+    if (size === 'large') {
+      SafeStore.setString('guia29n_text_size', 'large');
+      document.documentElement.dataset.textSize = 'large';
+    } else {
+      SafeStore.remove('guia29n_text_size');
+      delete document.documentElement.dataset.textSize;
+    }
+    syncSettingsDialogUI();
+  }
+
+  function syncSettingsDialogUI() {
+    // Constituency radio
+    document.querySelectorAll('input[name="constituency"]').forEach((inp) => {
+      inp.checked = inp.value === state.settings.constituency;
+    });
+
+    // Mesa inputs
+    const mesaEl = document.getElementById('input-mesa-id');
+    const jezEl = document.getElementById('input-jez-phone');
+    const repEl = document.getElementById('input-rep-info');
+    if (mesaEl) mesaEl.value = state.settings.mesaId || '';
+    if (jezEl) jezEl.value = state.settings.jezPhone || '';
+    if (repEl) repEl.value = state.settings.repInfo || '';
+
+    // Theme 3-state buttons with current system label
+    const sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const sysBtn = document.getElementById('theme-btn-system');
+    if (sysBtn) sysBtn.textContent = 'Sistema (' + (sysDark ? 'oscuro' : 'claro') + ')';
+
+    const currentScheme = getStoredColorScheme();
+    document.querySelectorAll('[data-theme-choice]').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.themeChoice === currentScheme);
+    });
+
+    // Text size buttons
+    const currentSize = document.documentElement.dataset.textSize === 'large' ? 'large' : 'normal';
+    document.querySelectorAll('[data-size-choice]').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.sizeChoice === currentSize);
+    });
+
+    // Storage status note
+    const statusHint = document.getElementById('storage-status-hint');
+    if (statusHint) {
+      statusHint.textContent = SafeStore.isPersistent
+        ? 'Almacenamiento local activo: tus checklists, notas y cálculos se conservan sin conexión.'
+        : 'Modo vista previa aislada (p. ej. iOS Quick Look): tus marcas se mantienen mientras no cierres esta ventana.';
+    }
+  }
+
+  function openSettingsDialog() {
+    syncSettingsDialogUI();
+    dialogSettings.showModal();
+  }
+
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'guia29n_color_scheme') {
+      const meta = document.querySelector('meta[name="color-scheme"]');
+      if (meta) meta.content = (e.newValue === 'light' || e.newValue === 'dark') ? e.newValue : 'light dark';
+      syncSettingsDialogUI();
+    }
+  });
+
+  /* ------------------------------------------------------------------------
+     14. Delegación de eventos globales
+     ------------------------------------------------------------------------ */
+  document.querySelectorAll('.nav-item').forEach((btn) => {
+    btn.addEventListener('click', () => setTab(btn.dataset.tab));
+  });
+
+  document.getElementById('btn-open-search').addEventListener('click', openSearchDialog);
+  document.getElementById('btn-open-settings').addEventListener('click', openSettingsDialog);
+  document.getElementById('btn-header-sos').addEventListener('click', () => setTab('sos', { sosFilter: 'todas' }));
+
+  searchInput.addEventListener('input', () => renderSearchResults(searchInput.value));
+  document.getElementById('search-quick-chips').addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-search-term]');
+    if (!chip) return;
+    searchInput.value = chip.dataset.searchTerm;
+    renderSearchResults(searchInput.value);
+    searchInput.focus();
+  });
+
+  document.getElementById('search-results').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-search-idx]');
+    if (!btn) return;
+    const container = document.getElementById('search-results');
+    const hit = container._hits && container._hits[Number(btn.dataset.searchIdx)];
+    if (!hit) return;
+    dialogSearch.close();
+    if (hit.glossaryTerm) {
+      openGlossaryDialog(hit.glossaryTerm);
+    } else if (hit.go) {
+      setTab(hit.go.tab, hit.go);
+    }
+  });
+
+  // Settings dialog events
+  dialogSettings.addEventListener('change', (e) => {
+    if (e.target.name === 'constituency') {
+      state.settings.constituency = e.target.value;
+      saveSettings();
+      renderCurrentView();
+    }
+  });
+
+  dialogSettings.addEventListener('input', (e) => {
+    if (e.target.id === 'input-mesa-id') {
+      state.settings.mesaId = e.target.value;
+      saveSettings();
+      updateHeaderStatus();
+    } else if (e.target.id === 'input-jez-phone') {
+      state.settings.jezPhone = e.target.value;
+      saveSettings();
+    } else if (e.target.id === 'input-rep-info') {
+      state.settings.repInfo = e.target.value;
+      saveSettings();
+    }
+  });
+
+  dialogSettings.addEventListener('click', (e) => {
+    const themeBtn = e.target.closest('[data-theme-choice]');
+    if (themeBtn) {
+      applyColorScheme(themeBtn.dataset.themeChoice);
+      return;
+    }
+    const sizeBtn = e.target.closest('[data-size-choice]');
+    if (sizeBtn) {
+      applyTextSize(sizeBtn.dataset.sizeChoice);
+      return;
+    }
+    if (e.target.id === 'btn-reset-checks') {
+      state.checks = {};
+      state.interruption = { runningSince: null, manualMinutes: 0, logs: [] };
+      state.actas = {
+        congreso: Object.assign({}, defaultActas.congreso),
+        senado: Object.assign({}, defaultActas.senado)
+      };
+      saveChecks();
+      saveInterruption();
+      saveActas();
+      dialogSettings.close();
+      renderCurrentView();
+    }
+  });
+
+  // Main view delegation
+  viewRoot.addEventListener('click', (e) => {
+    const phaseBtn = e.target.closest('[data-phase]');
+    if (phaseBtn) {
+      state.phaseId = phaseBtn.dataset.phase;
+      renderCurrentView();
+      return;
+    }
+
+    const toolTab = e.target.closest('[data-tool-tab]');
+    if (toolTab) {
+      state.toolId = toolTab.dataset.toolTab;
+      renderCurrentView();
+      return;
+    }
+
+    const sosBtn = e.target.closest('[data-sos-filter]');
+    if (sosBtn) {
+      state.sosFilter = sosBtn.dataset.sosFilter;
+      renderCurrentView();
+      return;
+    }
+
+    const voteChamberBtn = e.target.closest('[data-vote-chamber]');
+    if (voteChamberBtn) {
+      state.voteChamber = voteChamberBtn.dataset.voteChamber;
+      renderCurrentView();
+      return;
+    }
+
+    const tratoSub = e.target.closest('[data-trato-sub]');
+    if (tratoSub) {
+      state.tratoSubtab = tratoSub.dataset.tratoSub;
+      renderCurrentView();
+      return;
+    }
+
+    const docsSub = e.target.closest('[data-docs-sub]');
+    if (docsSub) {
+      state.docsSubtab = docsSub.dataset.docsSub;
+      renderCurrentView();
+      return;
+    }
+
+    const actaCh = e.target.closest('[data-acta-chamber]');
+    if (actaCh) {
+      state.actaChamber = actaCh.dataset.actaChamber;
+      renderCurrentView();
+      return;
+    }
+
+    const voterChoice = e.target.closest('[data-voter-opt]');
+    if (voterChoice) {
+      const node = DATA.voterDecision[voterChoice.dataset.voterNode];
+      const opt = node && node.options[Number(voterChoice.dataset.voterOpt)];
+      if (!opt) return;
+      if (opt.verdict) {
+        state.voterVerdict = opt.verdict;
+      } else if (opt.next) {
+        state.voterPath.push(opt.next);
+      }
+      renderCurrentView();
+      return;
+    }
+
+    const actionEl = e.target.closest('[data-action]');
+    if (!actionEl) return;
+    const action = actionEl.dataset.action;
+
+    if (action === 'go-tool') {
+      setTab('asistentes', { toolId: actionEl.dataset.tool });
+    } else if (action === 'open-settings') {
+      openSettingsDialog();
+    } else if (action === 'voter-reset') {
+      state.voterPath = ['start'];
+      state.voterVerdict = null;
+      renderCurrentView();
+    } else if (action === 'voter-back') {
+      if (state.voterVerdict) {
+        state.voterVerdict = null;
+      } else if (state.voterPath.length > 1) {
+        state.voterPath.pop();
+      }
+      renderCurrentView();
+    } else if (action === 'timer-start') {
+      state.interruption.runningSince = Date.now();
+      saveInterruption();
+      renderCurrentView();
+    } else if (action === 'timer-stop') {
+      if (state.interruption.runningSince) {
+        const start = new Date(state.interruption.runningSince);
+        const end = new Date();
+        const mins = Math.max(1, Math.ceil((end.getTime() - start.getTime()) / 60000));
+        const fmt = (dt) => String(dt.getHours()).padStart(2, '0') + ':' + String(dt.getMinutes()).padStart(2, '0');
+        state.interruption.logs.push({ from: fmt(start), to: fmt(end), minutes: mins });
+        state.interruption.runningSince = null;
+        saveInterruption();
+      }
+      renderCurrentView();
+    } else if (action === 'timer-reset') {
+      state.interruption = { runningSince: null, manualMinutes: 0, logs: [] };
+      saveInterruption();
+      renderCurrentView();
+    } else if (action === 'acta-clear') {
+      state.actas[state.actaChamber] = Object.assign({}, defaultActas[state.actaChamber]);
+      saveActas();
+      renderCurrentView();
+    }
+  });
+
+  // Checkboxes & Numeric inputs (in-place update preserves scroll & focus on mobile)
+  viewRoot.addEventListener('change', (e) => {
+    const chk = e.target.closest('[data-check-id]');
+    if (!chk) return;
+    state.checks[chk.dataset.checkId] = chk.checked;
+    saveChecks();
+
+    const row = chk.closest('.check-row');
+    if (row) row.classList.toggle('is-done', chk.checked);
+
+    const card = chk.closest('[data-checklist-card]');
+    if (card) {
+      const all = card.querySelectorAll('[data-check-id]');
+      const done = Array.prototype.filter.call(all, (el) => el.checked).length;
+      const pct = all.length ? Math.round((done / all.length) * 100) : 0;
+      const badge = card.querySelector('[data-checklist-badge]');
+      const fill = card.querySelector('[data-checklist-fill]');
+      const pctEl = card.querySelector('[data-checklist-pct]');
+      if (badge) {
+        badge.textContent = done + ' / ' + all.length;
+        badge.className = 'badge ' + (done === all.length ? 'badge-ok' : 'badge-info');
+      }
+      if (fill) fill.style.width = pct + '%';
+      if (pctEl) pctEl.textContent = pct + '%';
+    }
+  });
+
+  viewRoot.addEventListener('input', (e) => {
+    if (e.target.id === 'input-manual-mins') {
+      state.interruption.manualMinutes = Math.max(0, parseInt(e.target.value, 10) || 0);
+      saveInterruption();
+      const totalMins = getTotalInterruptedMinutes();
+      const minsEl = document.getElementById('prorroga-total-mins');
+      const closeEl = document.getElementById('prorroga-closing-time');
+      if (minsEl) minsEl.textContent = totalMins + ' min';
+      if (closeEl) closeEl.textContent = formatMinutesAsClosingTime(totalMins);
+      return;
+    }
+
+    const field = e.target.dataset && e.target.dataset.actaField;
+    if (field) {
+      state.actas[state.actaChamber][field] = e.target.value;
+      saveActas();
+
+      const ch = state.actaChamber;
+      const d = state.actas[ch];
+      const c = getConstituency();
+      const nCenso = parseInt(d.censo, 10) || 0;
+      const nAltas = parseInt(d.altas, 10) || 0;
+      const nErrores = parseInt(d.errores, 10) || 0;
+      const totalElectores = nCenso + nAltas;
+      const nVotCens = parseInt(d.votCensados, 10) || 0;
+      const nVotInt = parseInt(d.votInterv, 10) || 0;
+      const totalVotantes = nVotCens + nVotInt;
+      const nSobres = parseInt(d.sobres, 10) || 0;
+      const nCand = parseInt(d.candidaturas, 10) || 0;
+      const nBlancos = parseInt(d.blancos, 10) || 0;
+      const nNulos = parseInt(d.nulos, 10) || 0;
+      const sumaEscrutinio = nCand + nBlancos + nNulos;
+      const hasNumbers = d.censo !== '' || d.votCensados !== '' || d.sobres !== '' || d.candidaturas !== '';
+
+      const elElec = document.getElementById('acta-total-electores');
+      const elVot = document.getElementById('acta-total-votantes');
+      const elVal = document.getElementById('acta-validation-box');
+      if (elElec) elElec.textContent = String(totalElectores);
+      if (elVot) elVot.textContent = String(totalVotantes);
+      if (elVal) {
+        elVal.innerHTML = renderActaValidationHtml(
+          hasNumbers,
+          totalVotantes === nSobres,
+          totalVotantes === sumaEscrutinio,
+          nCenso === 0 || nVotCens <= totalElectores,
+          totalVotantes,
+          nSobres,
+          sumaEscrutinio,
+          totalElectores,
+          nVotCens,
+          nNulos,
+          nErrores,
+          ch,
+          c.senateMax
+        );
+      }
+    }
+  });
+
+  /* ------------------------------------------------------------------------
+     15. Registro seguro de Service Worker (solo HTTPS o localhost)
+     ------------------------------------------------------------------------ */
+  if (
+    'serviceWorker' in navigator &&
+    !window.__GUIA_29N_SINGLEFILE__ &&
+    (window.location.protocol === 'https:' ||
+      window.location.hostname === 'localhost' ||
+      window.location.hostname === '127.0.0.1')
+  ) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+
+  // Arranque inicial
+  renderCurrentView();
+})();
+
+</script>
+</body>
+</html>
